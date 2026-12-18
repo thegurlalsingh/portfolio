@@ -1,0 +1,2050 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gurlal Singh — Creative Engineer &amp; Interface Architect</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;family=Syne:wght@800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary": "#000000",
+            "error-container": "#27272a",
+            "on-secondary": "#000000",
+            "on-background": "#ffffff",
+            "on-secondary-fixed-variant": "#27272a",
+            "secondary-container": "#27272a",
+            "on-secondary-fixed": "#000000",
+            "surface-container-high": "#1a1a1c",
+            "primary": "#ffffff",
+            "secondary-fixed-dim": "#d4d4d8",
+            "primary-container": "#e4e4e7",
+            "on-primary-container": "#000000",
+            "on-surface-variant": "#a1a1aa",
+            "surface-tint": "#ffffff",
+            "tertiary-fixed-dim": "#d4d4d8",
+            "background": "#000000",
+            "on-surface": "#ffffff",
+            "on-secondary-container": "#e4e4e7",
+            "tertiary-container": "#27272a",
+            "secondary": "#d4d4d8",
+            "on-tertiary-fixed-variant": "#27272a",
+            "surface": "#000000",
+            "on-tertiary-container": "#ffffff",
+            "surface-container": "#0e0e10",
+            "on-tertiary": "#000000",
+            "error": "#ffffff",
+            "on-error-container": "#ffffff",
+            "surface-variant": "#18181b",
+            "outline": "#71717a",
+            "tertiary": "#e4e4e7",
+            "on-error": "#000000",
+            "tertiary-fixed": "#f4f4f5",
+            "surface-dim": "#000000",
+            "surface-container-highest": "#27272a",
+            "surface-container-low": "#09090b",
+            "primary-fixed-dim": "#d4d4d8",
+            "surface-container-lowest": "#000000",
+            "primary-fixed": "#ffffff",
+            "outline-variant": "#27272a",
+            "secondary-fixed": "#f4f4f5",
+            "on-primary-fixed-variant": "#18181b",
+            "inverse-primary": "#000000",
+            "inverse-surface": "#ffffff",
+            "on-primary-fixed": "#000000",
+            "surface-bright": "#27272a",
+            "inverse-on-surface": "#000000",
+            "on-tertiary-fixed": "#000000"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "margin": "1.5rem",
+            "space-lg": "1.5rem",
+            "space-md": "1rem",
+            "gutter": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-xl": "3rem"
+          },
+          "fontFamily": {
+            "display-lg": ["Space Grotesk"],
+            "display-lg-mobile": ["Space Grotesk"],
+            "label-lg": ["JetBrains Mono"],
+            "headline-lg": ["Space Grotesk"],
+            "headline-lg-mobile": ["Space Grotesk"],
+            "body-lg": ["Inter"],
+            "body-sm": ["Inter"],
+            "label-sm": ["JetBrains Mono"],
+            "headline-md": ["Space Grotesk"],
+            "body-md": ["Inter"],
+            "headline-sm": ["Space Grotesk"]
+          },
+          "fontSize": {
+            "display-lg": ["56px", { "lineHeight": "60px", "letterSpacing": "-0.03em", "fontWeight": "600" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "label-lg": ["13px", { "lineHeight": "18px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+            "headline-lg": ["36px", { "lineHeight": "42px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "500" }],
+            "headline-md": ["24px", { "lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background-color: #000000;
+    }
+
+    .syne-font {
+      font-family: 'Syne', sans-serif;
+    }
+
+    .space-font {
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    /* Opening Domino-Cascade Transition Overlay */
+    #dominoOverlay {
+      transition: opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.55s;
+    }
+    #dominoOverlay.domino-fade-out {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    .domino-block {
+      width: 14px;
+      height: 68px;
+      background-color: #ffffff;
+      border-radius: 2px;
+      transform-origin: bottom right;
+      transform: rotate(0deg);
+      will-change: transform;
+    }
+    @keyframes dominoFall {
+      0% {
+        transform: rotate(0deg);
+      }
+      72% {
+        transform: rotate(82deg);
+      }
+      86% {
+        transform: rotate(77deg);
+      }
+      100% {
+        transform: rotate(82deg);
+      }
+    }
+    .domino-block.domino-falling {
+      animation: dominoFall 0.4s cubic-bezier(0.45, 0.05, 0.55, 0.95) forwards;
+    }
+
+    /* Monochrome Decryption Speed Slider */
+    input[type="range"].decrypt-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 2px;
+      background: rgba(255, 255, 255, 0.25);
+      border-radius: 9999px;
+      outline: none;
+    }
+    input[type="range"].decrypt-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 12px;
+      height: 12px;
+      border-radius: 9999px;
+      background: #ffffff;
+      border: 1px solid #000000;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    input[type="range"].decrypt-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.2);
+      box-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+    }
+    input[type="range"].decrypt-slider::-moz-range-thumb {
+      width: 12px;
+      height: 12px;
+      border-radius: 9999px;
+      background: #ffffff;
+      border: 1px solid #000000;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    input[type="range"].decrypt-slider::-moz-range-thumb:hover {
+      transform: scale(1.2);
+      box-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+    }
+
+    .scroll-container {
+      height: 100vh;
+      overflow-y: scroll;
+      scroll-snap-type: y mandatory;
+      scroll-behavior: smooth;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    .scroll-container::-webkit-scrollbar {
+      display: none;
+    }
+
+    .screen-section {
+      height: 100vh;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+    }
+
+    .about-pinned-section {
+      height: 500vh;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+    }
+
+    .reveal-word {
+      color: rgba(255, 255, 255, 0.18);
+      transition: color 0.15s ease-out, text-shadow 0.15s ease-out;
+      display: inline-block;
+    }
+    .reveal-word.is-active {
+      color: rgba(255, 255, 255, 1);
+      text-shadow: 0 0 24px rgba(255, 255, 255, 0.28);
+    }
+
+    .projects-pinned-section {
+      height: 300vh;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+    }
+
+    .stack-pinned-section {
+      height: 500vh;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+    }
+
+    /* Isometric 4-Layer Tech Stack */
+    .iso-scene {
+      perspective: 1600px;
+    }
+    .iso-stack {
+      transform-style: preserve-3d;
+      transform: rotateX(56deg) rotateZ(-42deg);
+      transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .iso-slab {
+      transform-style: preserve-3d;
+      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+                  opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.4s ease,
+                  background-color 0.4s ease,
+                  box-shadow 0.5s ease;
+    }
+    .iso-pillar {
+      transform-style: preserve-3d;
+      transition: height 0.7s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s ease;
+    }
+    .panel-transition {
+      transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1), transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Interactive Trophy Vault 3D Pedestal Stage */
+    .vault-scene {
+      perspective: 1400px;
+    }
+    .vault-carousel {
+      transform-style: preserve-3d;
+      transition: transform 0.95s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .pedestal-slot {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform-style: preserve-3d;
+      transition: opacity 0.45s ease, filter 0.45s ease;
+    }
+    .pedestal-base {
+      transform: rotateX(68deg);
+      transform-style: preserve-3d;
+    }
+    @keyframes floatArtifact {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    .artifact-float {
+      animation: floatArtifact 4.2s ease-in-out infinite;
+    }
+    .hud-enter {
+      animation: hudFadeIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes hudFadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Transition 1 -> 2: Curtain Wipe & Scale */
+    .reveal-curtain {
+      clip-path: inset(15% 0 0 0);
+      transform: scale(0.96);
+      opacity: 0;
+      transition: clip-path 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+                  transform 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+                  opacity 0.65s ease-out;
+    }
+    .is-visible .reveal-curtain {
+      clip-path: inset(0 0 0 0);
+      transform: scale(1);
+      opacity: 1;
+    }
+
+    /* Transition 2 -> 3: Horizontal Slide & Skew */
+    .reveal-slide-skew {
+      transform: translateX(60px) skewY(2deg);
+      opacity: 0;
+      transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+                  opacity 0.7s ease-out;
+    }
+    .is-visible .reveal-slide-skew {
+      transform: translateX(0) skewY(0deg);
+      opacity: 1;
+    }
+    .reveal-slide-skew-delay {
+      transition-delay: 0.14s;
+    }
+
+    /* Transition 3 -> 4: 3D Perspective Zoom */
+    .reveal-perspective {
+      transform: perspective(1200px) rotateX(10deg) scale(0.92);
+      opacity: 0;
+      transform-origin: center bottom;
+      transition: transform 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+                  opacity 0.75s ease-out;
+    }
+    .is-visible .reveal-perspective {
+      transform: perspective(1200px) rotateX(0deg) scale(1);
+      opacity: 1;
+    }
+
+    /* Crazy Hero <-> Tic-Tac-Toe Transitions */
+    .hero-piece {
+      transition: transform 0.65s cubic-bezier(0.68, -0.55, 0.265, 1.55),
+                  opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1),
+                  filter 0.55s ease-out;
+      will-change: transform, opacity, filter;
+    }
+
+    .hero-crazy-exit .hero-piece-pill {
+      transform: perspective(900px) translate3d(-120px, -160px, 120px) rotateZ(-24deg) rotateX(45deg) scale(0.35);
+      opacity: 0;
+      filter: blur(10px);
+      pointer-events: none;
+    }
+
+    .hero-crazy-exit .hero-piece-title {
+      transform: perspective(900px) translate3d(0, -40px, -300px) rotateX(65deg) skewX(-18deg) scale(1.45);
+      opacity: 0;
+      filter: blur(18px);
+      pointer-events: none;
+    }
+
+    .hero-crazy-exit .hero-piece-sub {
+      transform: perspective(900px) translate3d(160px, 60px, 100px) rotateZ(18deg) rotateY(-35deg) scale(0.4);
+      opacity: 0;
+      filter: blur(10px);
+      pointer-events: none;
+    }
+
+    .hero-crazy-exit .hero-piece-actions {
+      transform: perspective(900px) translate3d(-80px, 180px, -150px) rotateX(-50deg) scale(0.3);
+      opacity: 0;
+      filter: blur(12px);
+      pointer-events: none;
+    }
+
+    .hero-crazy-exit .hero-piece-scroll {
+      transform: translate3d(0, 100px, 0) scale(0.4);
+      opacity: 0;
+      filter: blur(8px);
+      pointer-events: none;
+    }
+
+    /* Tic-Tac-Toe Overlay Kinetic Entrance & Exit */
+    #tttContainer {
+      transform: perspective(1100px) scale(0.55) rotateX(-25deg) rotateZ(4deg);
+      opacity: 0;
+      filter: blur(16px);
+      pointer-events: none;
+      transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+                  opacity 0.5s ease-out,
+                  filter 0.5s ease-out;
+      will-change: transform, opacity, filter;
+    }
+
+    #tttContainer.ttt-active {
+      transform: perspective(1100px) scale(1) rotateX(0deg) rotateZ(0deg);
+      opacity: 1;
+      filter: blur(0px);
+      pointer-events: auto;
+    }
+
+    @keyframes drawIn {
+      from {
+        opacity: 0;
+        transform: scale(0.75) rotate(-8deg);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1) rotate(0deg);
+      }
+    }
+    .mark-animate {
+      animation: drawIn 180ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .scroll-container {
+        scroll-behavior: auto;
+      }
+      #dominoOverlay {
+        display: none !important;
+      }
+      .reveal-curtain,
+      .reveal-slide-skew,
+      .reveal-perspective,
+      .hero-piece,
+      #tttContainer {
+        clip-path: none !important;
+        transform: none !important;
+        filter: none !important;
+        transition: opacity 0.2s ease !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-white selection:text-black">
+<!-- Opening Domino-Cascade Transition Overlay -->
+<div aria-hidden="true" class="fixed inset-0 z-[100] bg-[#000000] flex items-center justify-center overflow-hidden domino-fade-out" id="dominoOverlay">
+<div class="flex items-end justify-center gap-3 sm:gap-4 px-6" id="dominoRow"><div class="domino-block domino-falling" style="animation-delay: 0.22s;"></div><div class="domino-block domino-falling" style="animation-delay: 0.36s;"></div><div class="domino-block domino-falling" style="animation-delay: 0.493s;"></div><div class="domino-block domino-falling" style="animation-delay: 0.62s;"></div><div class="domino-block domino-falling" style="animation-delay: 0.741s;"></div><div class="domino-block domino-falling" style="animation-delay: 0.855s;"></div><div class="domino-block domino-falling" style="animation-delay: 0.962s;"></div><div class="domino-block domino-falling" style="animation-delay: 1.063s;"></div><div class="domino-block domino-falling" style="animation-delay: 1.157s;"></div><div class="domino-block domino-falling" style="animation-delay: 1.245s;"></div><div class="domino-block domino-falling" style="animation-delay: 1.326s;"></div><div class="domino-block domino-falling" style="animation-delay: 1.401s;"></div><div class="domino-block domino-falling" style="animation-delay: 1.469s;"></div><div class="domino-block domino-falling" style="animation-delay: 1.53s;"></div><div class="domino-block domino-falling" style="animation-delay: 1.585s;"></div><div class="domino-block domino-falling" style="animation-delay: 1.634s;"></div></div>
+</div>
+<!-- Fixed Minimal TopNavBar -->
+<!-- Fixed Bottom-Center Horizontal Section Indicator -->
+<aside aria-label="Section Indicator" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-40 hidden md:flex flex-row items-center gap-6">
+<button class="side-dot nav-scroll-trigger group flex items-center gap-2 focus:outline-none" data-target="screen-01" type="button">
+<span class="side-label font-label-sm text-label-sm text-primary transition-colors duration-200">01</span>
+<span class="side-pill w-4 h-0.5 bg-primary transition-all duration-300 rounded-full"></span>
+</button>
+<button class="side-dot nav-scroll-trigger group flex items-center gap-2 focus:outline-none" data-target="screen-02" type="button">
+<span class="side-label font-label-sm text-label-sm text-on-surface-variant group-hover:text-on-surface transition-colors duration-200">02</span>
+<span class="side-pill w-2 h-0.5 bg-outline-variant group-hover:bg-on-surface-variant transition-all duration-300 rounded-full"></span>
+</button>
+<button class="side-dot nav-scroll-trigger group flex items-center gap-2 focus:outline-none" data-target="screen-03" type="button">
+<span class="side-label font-label-sm text-label-sm text-on-surface-variant group-hover:text-on-surface transition-colors duration-200">03</span>
+<span class="side-pill w-2 h-0.5 bg-outline-variant group-hover:bg-on-surface-variant transition-all duration-300 rounded-full"></span>
+</button>
+<button class="side-dot nav-scroll-trigger group flex items-center gap-2 focus:outline-none" data-target="screen-04" type="button">
+<span class="side-label font-label-sm text-label-sm text-on-surface-variant group-hover:text-on-surface transition-colors duration-200">04</span>
+<span class="side-pill w-2 h-0.5 bg-outline-variant group-hover:bg-on-surface-variant transition-all duration-300 rounded-full"></span>
+</button>
+</aside>
+<!-- Main Vertical Scroll Container -->
+<main class="scroll-container" id="scroll-container">
+<!-- Screen 1: Hero / Intro (Interactive Particle Magnetic Assembly + Integrated Tic-Tac-Toe) -->
+<section class="screen-section relative flex flex-col justify-center items-center px-6 overflow-hidden is-visible" data-screen="01" id="screen-01">
+<!-- Interactive Physics Particle Field Canvas -->
+<canvas class="absolute inset-0 z-0 cursor-crosshair" height="1024" id="particleCanvas" width="1280"></canvas>
+<!-- Interactive Mouse-Tracking Radial Glow -->
+<div class="pointer-events-none absolute inset-0 z-0 transition-opacity duration-500" id="hero-glow" style="background: radial-gradient(600px at 0.3125% 75.9766%, rgba(255, 255, 255, 0.1), transparent 65%);"></div>
+<!-- Hero Portfolio Content -->
+<div class="relative z-10 max-w-[1200px] w-full mx-auto text-center flex flex-col items-center pointer-events-none" id="heroContent">
+<div class="inline-flex flex-col items-stretch max-w-full"><div class="hero-piece hero-piece-pill pointer-events-auto w-full flex flex-wrap items-center justify-between gap-4 mb-6"><button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-white/20 bg-black/60 backdrop-blur-sm text-label-sm text-on-surface-variant hover:text-white hover:border-white/50 transition-all duration-200 active:scale-95 space-font" id="replayDecryptBtn" type="button"><span class="material-symbols-outlined text-xs" data-icon="refresh">refresh</span><span>Review transition again</span></button><div class="inline-flex items-center gap-3 px-3.5 py-1.5 rounded-full border border-white/20 bg-black/60 backdrop-blur-sm space-font"><label class="text-[11px] uppercase tracking-[0.08em] text-zinc-300 font-medium whitespace-nowrap" for="decryptSpeedSlider">Decryption Speed</label><span class="text-[10px] uppercase tracking-wider text-zinc-500">Slow</span><input aria-label="Decryption Speed" class="decrypt-slider w-24 sm:w-28 cursor-pointer" id="decryptSpeedSlider" max="100" min="1" type="range" value="25"/><span class="text-[10px] uppercase tracking-wider text-zinc-500">Fast</span></div></div><h1 class="hero-piece hero-piece-title syne-font text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-black tracking-tighter uppercase text-white drop-shadow-[0_0_40px_rgba(255,255,255,0.35)] leading-[0.95]" id="decryptTarget">GURLAL<br/>SINGH</h1></div>
+<p class="hero-piece hero-piece-sub mt-6 font-body-md md:font-body-lg text-body-md md:text-body-lg text-on-surface-variant max-w-xl space-font">
+          Creative Engineer &amp; Interface Architect
+        </p>
+<div class="hero-piece hero-piece-actions mt-8 flex flex-wrap items-center justify-center gap-4 pointer-events-auto">
+<a class="nav-scroll-trigger inline-flex items-center gap-2 bg-white text-black hover:bg-zinc-200 text-label-lg px-6 py-3 rounded-lg transition-all duration-200 active:scale-95 shadow-[0_0_24px_rgba(255,255,255,0.25)] space-font" data-target="screen-about" href="#screen-about">
+<span>Scroll Portfolio</span>
+<span class="material-symbols-outlined text-base" data-icon="arrow_downward">arrow_downward</span>
+</a>
+<button class="inline-flex items-center gap-2 border border-white/40 bg-black/50 backdrop-blur-sm text-white hover:border-white hover:bg-white/10 text-label-lg px-6 py-3 rounded-lg transition-all duration-200 active:scale-95 space-font" id="playGameBtn" type="button">
+<span>Let's Play a Game</span>
+<span class="material-symbols-outlined text-base" data-icon="sports_esports">sports_esports</span>
+</button>
+</div>
+</div>
+<!-- Scroll Cue -->
+<!-- Integrated Tic-Tac-Toe Game Overlay -->
+<div aria-hidden="true" class="absolute inset-0 z-20 flex items-center justify-center px-4 pt-16 pb-6" id="tttContainer">
+<div class="w-full max-w-[440px] bg-black/85 backdrop-blur-xl border border-white/20 rounded-xl p-5 sm:p-6 shadow-[0_0_60px_rgba(255,255,255,0.08)] space-font">
+<!-- Game Header -->
+<div class="mb-4 flex items-end justify-between border-b border-white/15 pb-3">
+<div>
+<p class="space-font text-[11px] tracking-[0.14em] uppercase text-zinc-400 mb-0.5">01 // INTERACTIVE</p>
+<h2 class="syne-font text-2xl sm:text-3xl font-extrabold uppercase tracking-tight text-white">Tic-Tac-Toe</h2>
+</div>
+<span class="space-font text-[11px] font-semibold tracking-wider uppercase text-zinc-300 px-2.5 py-1 rounded-lg bg-zinc-900 border border-white/15">VS AI</span>
+</div>
+<!-- Live Scoreboard -->
+<div class="grid grid-cols-3 gap-2.5 mb-4">
+<div class="bg-zinc-950/90 border border-white/15 rounded-lg p-2.5 text-center">
+<p class="space-font text-[10px] tracking-[0.1em] uppercase text-zinc-400 mb-0.5">PLAYER (X)</p>
+<p class="syne-font text-xl font-extrabold text-white" id="score-player">0</p>
+</div>
+<div class="bg-zinc-950/90 border border-white/15 rounded-lg p-2.5 text-center">
+<p class="space-font text-[10px] tracking-[0.1em] uppercase text-zinc-400 mb-0.5">DRAWS</p>
+<p class="syne-font text-xl font-extrabold text-zinc-400" id="score-draws">0</p>
+</div>
+<div class="bg-zinc-950/90 border border-white/15 rounded-lg p-2.5 text-center">
+<p class="space-font text-[10px] tracking-[0.1em] uppercase text-zinc-400 mb-0.5">COMPUTER (O)</p>
+<p class="syne-font text-xl font-extrabold text-white" id="score-computer">0</p>
+</div>
+</div>
+<!-- Turn Indicator / Status Banner -->
+<div class="flex items-center justify-between px-3.5 py-2 rounded-lg bg-zinc-950/90 border border-white/15 mb-4" id="status-banner">
+<div class="flex items-center gap-2.5">
+<span class="w-2 h-2 rounded-full bg-white" id="status-dot"></span>
+<span class="space-font text-xs sm:text-sm font-medium text-white" id="status-text">Your Turn (X)</span>
+</div>
+<span class="space-font text-[11px] tracking-wider uppercase text-zinc-400" id="round-indicator">ROUND 01</span>
+</div>
+<!-- 3x3 Grid -->
+<div aria-label="Tic-Tac-Toe Board" class="grid grid-cols-3 gap-2 aspect-square w-full max-w-[290px] mx-auto mb-4" id="board" role="grid"><button aria-label="Cell 1" class="aspect-square w-full rounded-lg border border-white/15 bg-zinc-950/90 flex items-center justify-center text-white transition-all duration-150 hover:border-white/50 hover:bg-zinc-900 focus:outline-none focus:border-white disabled:cursor-default" data-index="0" type="button"></button><button aria-label="Cell 2" class="aspect-square w-full rounded-lg border border-white/15 bg-zinc-950/90 flex items-center justify-center text-white transition-all duration-150 hover:border-white/50 hover:bg-zinc-900 focus:outline-none focus:border-white disabled:cursor-default" data-index="1" type="button"></button><button aria-label="Cell 3" class="aspect-square w-full rounded-lg border border-white/15 bg-zinc-950/90 flex items-center justify-center text-white transition-all duration-150 hover:border-white/50 hover:bg-zinc-900 focus:outline-none focus:border-white disabled:cursor-default" data-index="2" type="button"></button><button aria-label="Cell 4" class="aspect-square w-full rounded-lg border border-white/15 bg-zinc-950/90 flex items-center justify-center text-white transition-all duration-150 hover:border-white/50 hover:bg-zinc-900 focus:outline-none focus:border-white disabled:cursor-default" data-index="3" type="button"></button><button aria-label="Cell 5" class="aspect-square w-full rounded-lg border border-white/15 bg-zinc-950/90 flex items-center justify-center text-white transition-all duration-150 hover:border-white/50 hover:bg-zinc-900 focus:outline-none focus:border-white disabled:cursor-default" data-index="4" type="button"></button><button aria-label="Cell 6" class="aspect-square w-full rounded-lg border border-white/15 bg-zinc-950/90 flex items-center justify-center text-white transition-all duration-150 hover:border-white/50 hover:bg-zinc-900 focus:outline-none focus:border-white disabled:cursor-default" data-index="5" type="button"></button><button aria-label="Cell 7" class="aspect-square w-full rounded-lg border border-white/15 bg-zinc-950/90 flex items-center justify-center text-white transition-all duration-150 hover:border-white/50 hover:bg-zinc-900 focus:outline-none focus:border-white disabled:cursor-default" data-index="6" type="button"></button><button aria-label="Cell 8" class="aspect-square w-full rounded-lg border border-white/15 bg-zinc-950/90 flex items-center justify-center text-white transition-all duration-150 hover:border-white/50 hover:bg-zinc-900 focus:outline-none focus:border-white disabled:cursor-default" data-index="7" type="button"></button><button aria-label="Cell 9" class="aspect-square w-full rounded-lg border border-white/15 bg-zinc-950/90 flex items-center justify-center text-white transition-all duration-150 hover:border-white/50 hover:bg-zinc-900 focus:outline-none focus:border-white disabled:cursor-default" data-index="8" type="button"></button></div>
+<!-- Game Controls -->
+<div class="flex items-center gap-2.5 mb-3">
+<button class="flex-1 inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-lg bg-white text-black space-font text-xs sm:text-sm font-semibold hover:bg-zinc-200 transition-colors duration-200 active:scale-95" id="btn-regame" type="button">
+<span class="material-symbols-outlined text-[16px]" data-icon="refresh">refresh</span>
+<span>Regame</span>
+</button>
+<button class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-lg bg-transparent border border-white/25 text-zinc-300 space-font text-xs sm:text-sm font-medium hover:text-white hover:border-white transition-colors duration-200 active:scale-95" id="btn-reset-scores" type="button">
+<span>Reset Scores</span>
+</button>
+</div>
+<!-- Back to Portfolio Button -->
+<button class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg border border-white/30 bg-black/60 text-white space-font text-xs sm:text-sm font-medium hover:bg-white/10 hover:border-white transition-all duration-200 active:scale-95" id="btn-back-portfolio" type="button">
+<span class="material-symbols-outlined text-[16px]" data-icon="arrow_back">arrow_back</span>
+<span>Let's Go Back to Portfolio</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Screen 1B: About Section (Scroll-Driven Word-by-Word Reveal) -->
+<section class="about-pinned-section relative bg-black" data-screen="01" id="screen-about">
+<!-- Sticky Centered Viewport -->
+<div class="h-screen sticky top-0 flex flex-col justify-between px-6 md:px-16 py-24 max-w-[1200px] mx-auto">
+<!-- Minimalist Section Header & Scroll Progress -->
+<div class="flex items-center justify-between w-full pt-2">
+<div class="flex items-center gap-3">
+<span class="w-2 h-2 rounded-full bg-white inline-block"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-widest">01 // ABOUT</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-24 md:w-32 h-[1px] bg-surface-container-highest overflow-hidden relative">
+<div class="h-full bg-on-surface w-0 transition-all duration-75" id="about-progress-bar" style="width: 0%;"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums" id="about-progress-percent">00%</span>
+</div>
+</div>
+<!-- Massive Statement -->
+<div class="my-auto py-8">
+<h2 class="space-font font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg leading-tight tracking-tight font-bold" id="reveal-statement" style="font-size: clamp(2.75rem, 6.2vw, 6rem); line-height: 1.05;"><span class="reveal-word">I</span> <span class="reveal-word">engineer</span> <span class="reveal-word">high-craft</span> <span class="reveal-word">digital</span> <span class="reveal-word">interfaces</span> <span class="reveal-word">where</span> <span class="reveal-word">precision</span> <span class="reveal-word">code</span> <span class="reveal-word">meets</span> <span class="reveal-word">kinetic</span> <span class="reveal-word">motion</span> <span class="reveal-word">and</span> <span class="reveal-word">interactive</span> <span class="reveal-word">3D</span> <span class="reveal-word">architecture.</span></h2>
+</div>
+<!-- Bottom Scroll Indicator & Readout -->
+<div class="flex items-center justify-between w-full pb-2">
+<div class="flex items-center gap-2 transition-opacity duration-300" id="about-scroll-indicator" style="opacity: 1;">
+<span aria-hidden="true" class="material-symbols-outlined text-on-surface-variant text-body-sm">south</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-widest">SCROLL TO REVEAL</span>
+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant hidden sm:block">
+<span id="word-counter">00</span> / <span id="word-total">15</span> WORDS
+</div>
+</div>
+</div>
+<!-- Snap-Align Spacers for Slower About Reveal (500vh total) -->
+<div aria-hidden="true" class="h-screen w-full snap-start snap-always pointer-events-none"></div>
+<div aria-hidden="true" class="h-screen w-full snap-start snap-always pointer-events-none"></div>
+<div aria-hidden="true" class="h-screen w-full snap-start snap-always pointer-events-none"></div>
+<div aria-hidden="true" class="h-screen w-full snap-start snap-always pointer-events-none"></div>
+</section>
+<!-- Screen 2: Selected Work (Scroll-Pinned Full-Viewport Showcase) -->
+<section class="projects-pinned-section relative" data-screen="02" id="screen-02">
+<!-- Sticky Full-Viewport Container -->
+<div class="sticky top-0 h-screen w-full flex items-center justify-center px-4 sm:px-8 md:px-12 py-8 md:py-12 z-10">
+<!-- Stationary Prominent Rounded Border Frame -->
+<div class="reveal-curtain relative w-full max-w-[1200px] h-full max-h-[82vh] border border-white/25 rounded-2xl bg-black/90 backdrop-blur-md p-6 sm:p-10 md:p-14 flex flex-col justify-between overflow-hidden shadow-[0_0_80px_rgba(255,255,255,0.04)]">
+<!-- Frame Top Bar: Section Title & Progress Indicator -->
+<div class="flex items-center justify-between border-b border-white/15 pb-4 shrink-0">
+<div class="flex items-center gap-3">
+<span class="font-label-sm text-label-sm text-white/60">02 // SELECTED WORK</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden sm:flex items-center gap-1.5" id="project-dots">
+<span class="project-dot w-5 h-1 rounded-full bg-white transition-all duration-300"></span>
+<span class="project-dot w-2 h-1 rounded-full bg-white/25 transition-all duration-300"></span>
+<span class="project-dot w-2 h-1 rounded-full bg-white/25 transition-all duration-300"></span>
+</div>
+<span class="font-label-sm text-label-sm text-white tracking-widest" id="project-counter">01 / 03</span>
+</div>
+</div>
+<!-- Animated Project Content Stage -->
+<div class="relative flex-1 w-full overflow-hidden my-4">
+<!-- Project 01 -->
+<article class="project-slide absolute inset-0 flex flex-col justify-center" data-project-index="0" style="opacity: 1; transform: translateY(0px); pointer-events: auto;">
+<div class="max-w-3xl">
+<span class="font-label-sm text-label-sm text-zinc-400 tracking-[0.14em] uppercase block mb-3">01 // NEURAL CANVAS</span>
+<h2 class="syne-font text-4xl sm:text-6xl md:text-7xl font-black uppercase tracking-tight text-white mb-6 leading-[0.95]">
+                  Neural Canvas
+                </h2>
+<p class="font-body-md md:font-body-lg text-body-md md:text-body-lg text-zinc-300 mb-8 max-w-2xl leading-relaxed">
+                  Real-time generative shader playground and node-based visual synthesis engine running at 60fps in the browser. Engineered with custom WebGL pipelines for zero-overhead procedural art.
+                </p>
+<div class="flex flex-wrap gap-2.5 mb-8">
+<span class="font-label-sm text-label-sm bg-zinc-900 border border-white/15 text-zinc-200 px-3 py-1.5 rounded-lg">WebGL</span>
+<span class="font-label-sm text-label-sm bg-zinc-900 border border-white/15 text-zinc-200 px-3 py-1.5 rounded-lg">TypeScript</span>
+<span class="font-label-sm text-label-sm bg-zinc-900 border border-white/15 text-zinc-200 px-3 py-1.5 rounded-lg">GLSL</span>
+</div>
+<div class="flex flex-wrap items-center gap-4">
+<a class="inline-flex items-center gap-2 bg-white text-black hover:bg-zinc-200 font-label-lg text-label-lg px-5 py-2.5 rounded-lg transition-all duration-200 active:scale-95" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span>View Live Project</span>
+<span class="material-symbols-outlined text-base" data-icon="north_east">north_east</span>
+</a>
+<a class="inline-flex items-center gap-2 border border-white/30 text-white hover:border-white hover:bg-white/10 font-label-lg text-label-lg px-5 py-2.5 rounded-lg transition-all duration-200 active:scale-95" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span>Source Code</span>
+<span class="material-symbols-outlined text-base" data-icon="code">code</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Project 02 -->
+<article class="project-slide absolute inset-0 flex flex-col justify-center" data-project-index="1" style="opacity: 0; transform: translateY(90px); pointer-events: none;">
+<div class="max-w-3xl">
+<span class="font-label-sm text-label-sm text-zinc-400 tracking-[0.14em] uppercase block mb-3">02 // KINETIC OS</span>
+<h2 class="syne-font text-4xl sm:text-6xl md:text-7xl font-black uppercase tracking-tight text-white mb-6 leading-[0.95]">
+                  Kinetic OS
+                </h2>
+<p class="font-body-md md:font-body-lg text-body-md md:text-body-lg text-zinc-300 mb-8 max-w-2xl leading-relaxed">
+                  Spatial desktop environment with physics-driven window management, keyboard-first command palette, and zero-latency state sync across distributed workspaces.
+                </p>
+<div class="flex flex-wrap gap-2.5 mb-8">
+<span class="font-label-sm text-label-sm bg-zinc-900 border border-white/15 text-zinc-200 px-3 py-1.5 rounded-lg">React</span>
+<span class="font-label-sm text-label-sm bg-zinc-900 border border-white/15 text-zinc-200 px-3 py-1.5 rounded-lg">GSAP</span>
+<span class="font-label-sm text-label-sm bg-zinc-900 border border-white/15 text-zinc-200 px-3 py-1.5 rounded-lg">Tailwind</span>
+</div>
+<div class="flex flex-wrap items-center gap-4">
+<a class="inline-flex items-center gap-2 bg-white text-black hover:bg-zinc-200 font-label-lg text-label-lg px-5 py-2.5 rounded-lg transition-all duration-200 active:scale-95" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span>View Live Project</span>
+<span class="material-symbols-outlined text-base" data-icon="north_east">north_east</span>
+</a>
+<a class="inline-flex items-center gap-2 border border-white/30 text-white hover:border-white hover:bg-white/10 font-label-lg text-label-lg px-5 py-2.5 rounded-lg transition-all duration-200 active:scale-95" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span>Source Code</span>
+<span class="material-symbols-outlined text-base" data-icon="code">code</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Project 03 -->
+<article class="project-slide absolute inset-0 flex flex-col justify-center" data-project-index="2" style="opacity: 0; transform: translateY(180px); pointer-events: none;">
+<div class="max-w-3xl">
+<span class="font-label-sm text-label-sm text-zinc-400 tracking-[0.14em] uppercase block mb-3">03 // ECHO PROTOCOL</span>
+<h2 class="syne-font text-4xl sm:text-6xl md:text-7xl font-black uppercase tracking-tight text-white mb-6 leading-[0.95]">
+                  Echo Protocol
+                </h2>
+<p class="font-body-md md:font-body-lg text-body-md md:text-body-lg text-zinc-300 mb-8 max-w-2xl leading-relaxed">
+                  Distributed telemetry visualizer and low-latency audio-reactive interface for monitoring edge compute clusters in real time with sub-millisecond precision.
+                </p>
+<div class="flex flex-wrap gap-2.5 mb-8">
+<span class="font-label-sm text-label-sm bg-zinc-900 border border-white/15 text-zinc-200 px-3 py-1.5 rounded-lg">Next.js</span>
+<span class="font-label-sm text-label-sm bg-zinc-900 border border-white/15 text-zinc-200 px-3 py-1.5 rounded-lg">Node.js</span>
+<span class="font-label-sm text-label-sm bg-zinc-900 border border-white/15 text-zinc-200 px-3 py-1.5 rounded-lg">Python</span>
+</div>
+<div class="flex flex-wrap items-center gap-4">
+<a class="inline-flex items-center gap-2 bg-white text-black hover:bg-zinc-200 font-label-lg text-label-lg px-5 py-2.5 rounded-lg transition-all duration-200 active:scale-95" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span>View Live Project</span>
+<span class="material-symbols-outlined text-base" data-icon="north_east">north_east</span>
+</a>
+<a class="inline-flex items-center gap-2 border border-white/30 text-white hover:border-white hover:bg-white/10 font-label-lg text-label-lg px-5 py-2.5 rounded-lg transition-all duration-200 active:scale-95" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span>Source Code</span>
+<span class="material-symbols-outlined text-base" data-icon="code">code</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+<!-- Frame Bottom Bar: Scroll Hint -->
+<div class="flex items-center justify-between border-t border-white/15 pt-4 shrink-0">
+<span class="font-label-sm text-label-sm text-zinc-500">SCROLL TO EXPLORE PROJECTS</span>
+<span class="material-symbols-outlined text-zinc-400 text-base animate-bounce" data-icon="arrow_downward">arrow_downward</span>
+</div>
+</div>
+</div>
+<!-- Snap-Align Spacers for Project 02 and Project 03 -->
+<div aria-hidden="true" class="h-screen w-full snap-start snap-always pointer-events-none"></div>
+<div aria-hidden="true" class="h-screen w-full snap-start snap-always pointer-events-none"></div>
+</section>
+<!-- Screen 3: Scroll-Driven Isometric 4-Layer Tech Stack (Isolated Focus) -->
+<section class="stack-pinned-section relative" data-screen="03" id="screen-03">
+<!-- Sticky 100vh Viewport -->
+<div class="sticky top-0 h-screen w-full overflow-hidden flex flex-col justify-between px-6 pt-16 pb-10">
+<!-- Subtle Monochrome Grid Backdrop -->
+<div class="absolute inset-0 opacity-20 pointer-events-none" style="background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.18) 1px, transparent 0); background-size: 28px 28px;"></div>
+<!-- Top Section Header -->
+<div class="relative z-10 max-w-[1200px] mx-auto w-full flex items-end justify-between reveal-slide-skew">
+<div class="space-y-1.5">
+<p class="font-label-sm text-label-sm text-zinc-400 tracking-widest">ARCHITECTURE // SYSTEM OVERVIEW</p>
+</div>
+<div class="hidden sm:flex items-center gap-2 font-label-sm text-label-sm px-3 py-1.5 rounded bg-zinc-950/90 border border-white/20 text-zinc-300" id="stageStateBadge">OVERVIEW // 4 LAYERS</div>
+</div>
+<!-- Centered Large 3D Isometric Stack -->
+<div class="iso-scene relative z-10 flex-1 flex items-center justify-center my-auto">
+<div class="iso-stack relative w-64 h-64 sm:w-80 sm:h-80 md:w-[360px] md:h-[360px]" id="isoStack" style="transform: rotateX(56deg) rotateZ(-42deg) scale(1);">
+<!-- Vertical Connecting Wireframe Lines (4 corners) -->
+<div class="iso-pillar absolute top-0 left-0 w-[1px] bg-white/30 origin-bottom" id="pillar-tl" style="height: 84px; transform: rotateX(-90deg); opacity: 0.25;"></div>
+<div class="iso-pillar absolute top-0 right-0 w-[1px] bg-white/30 origin-bottom" id="pillar-tr" style="height: 84px; transform: rotateX(-90deg); opacity: 0.25;"></div>
+<div class="iso-pillar absolute bottom-0 left-0 w-[1px] bg-white/30 origin-bottom" id="pillar-bl" style="height: 84px; transform: rotateX(-90deg); opacity: 0.25;"></div>
+<div class="iso-pillar absolute bottom-0 right-0 w-[1px] bg-white/30 origin-bottom" id="pillar-br" style="height: 84px; transform: rotateX(-90deg); opacity: 0.25;"></div>
+<!-- Layer 04: DEVOPS & TOOLS (Bottom) -->
+<button class="iso-slab group absolute inset-0 w-full h-full rounded-xl bg-black/85 backdrop-blur-md border border-white/25 p-6 flex flex-col justify-between text-left focus:outline-none" data-layer="04" style="transform: translateZ(0px); opacity: 1; pointer-events: auto; border-color: rgba(255, 255, 255, 0.25); box-shadow: none;" type="button">
+<div class="flex items-center justify-between w-full">
+<span class="font-label-sm text-label-sm text-white">04 // DEVOPS &amp; TOOLS</span>
+<span class="w-2.5 h-2.5 rounded-full bg-white/40 transition-colors slab-dot"></span>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded bg-zinc-900 border border-white/15 text-zinc-300">Docker</span>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded bg-zinc-900 border border-white/15 text-zinc-300">Git</span>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded bg-zinc-900 border border-white/15 text-zinc-300">AWS</span>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded bg-zinc-900 border border-white/15 text-zinc-300">CI/CD</span>
+</div>
+</button>
+<!-- Layer 03: BACKEND & DB -->
+<button class="iso-slab group absolute inset-0 w-full h-full rounded-xl bg-black/85 backdrop-blur-md border border-white/25 p-6 flex flex-col justify-between text-left focus:outline-none" data-layer="03" style="transform: translateZ(28px); opacity: 1; pointer-events: auto; border-color: rgba(255, 255, 255, 0.25); box-shadow: none;" type="button">
+<div class="flex items-center justify-between w-full">
+<span class="font-label-sm text-label-sm text-white">03 // BACKEND &amp; DB</span>
+<span class="w-2.5 h-2.5 rounded-full bg-white/40 transition-colors slab-dot"></span>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded bg-zinc-900 border border-white/15 text-zinc-300">Node.js</span>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded bg-zinc-900 border border-white/15 text-zinc-300">Python</span>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded bg-zinc-900 border border-white/15 text-zinc-300">PostgreSQL</span>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded bg-zinc-900 border border-white/15 text-zinc-300">GraphQL</span>
+</div>
+</button>
+<!-- Layer 02: MOTION & 3D -->
+<button class="iso-slab group absolute inset-0 w-full h-full rounded-xl bg-black/85 backdrop-blur-md border border-white/25 p-6 flex flex-col justify-between text-left focus:outline-none" data-layer="02" style="transform: translateZ(56px); opacity: 1; pointer-events: auto; border-color: rgba(255, 255, 255, 0.25); box-shadow: none;" type="button">
+<div class="flex items-center justify-between w-full">
+<span class="font-label-sm text-label-sm text-white">02 // MOTION &amp; 3D</span>
+<span class="w-2.5 h-2.5 rounded-full bg-white/40 transition-colors slab-dot"></span>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded bg-zinc-900 border border-white/15 text-zinc-300">Three.js</span>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded bg-zinc-900 border border-white/15 text-zinc-300">GSAP</span>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded bg-zinc-900 border border-white/15 text-zinc-300">Framer Motion</span>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded bg-zinc-900 border border-white/15 text-zinc-300">WebGL</span>
+</div>
+</button>
+<!-- Layer 01: FRONTEND (Top) -->
+<button class="iso-slab group absolute inset-0 w-full h-full rounded-xl bg-black/90 backdrop-blur-md border border-white/45 p-6 flex flex-col justify-between text-left focus:outline-none" data-layer="01" style="transform: translateZ(84px); opacity: 1; pointer-events: auto; border-color: rgba(255, 255, 255, 0.45); box-shadow: none;" type="button">
+<div class="flex items-center justify-between w-full">
+<span class="font-label-sm text-label-sm text-white">01 // FRONTEND</span>
+<span class="w-2.5 h-2.5 rounded-full bg-white transition-colors slab-dot"></span>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded bg-zinc-900 border border-white/20 text-white">React</span>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded bg-zinc-900 border border-white/20 text-white">TypeScript</span>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded bg-zinc-900 border border-white/20 text-white">Next.js</span>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded bg-zinc-900 border border-white/20 text-white">Tailwind CSS</span>
+</div>
+</button>
+</div>
+</div>
+<!-- Bottom Overlay: Stage 0 Prompt OR Active Layer Detail Panel -->
+<div class="relative z-10 max-w-[720px] mx-auto w-full min-h-[140px] flex items-end justify-center">
+<!-- Stage 0 Prompt -->
+<div class="panel-transition flex flex-col items-center gap-2 pb-2 text-center" id="overviewPrompt">
+<span class="font-label-sm text-label-sm text-zinc-400 tracking-widest">SCROLL TO EXPLORE STACK</span>
+<span class="material-symbols-outlined text-white text-[20px] animate-bounce">keyboard_arrow_down</span>
+</div>
+<!-- Active Layer Detail Panel (Stages 1-4) -->
+<div class="panel-transition absolute inset-x-0 bottom-0 opacity-0 translate-y-4 pointer-events-none rounded-xl bg-zinc-950/90 backdrop-blur-md border border-white/20 p-6 shadow-2xl" id="layerPanel">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div class="space-y-1.5">
+<span class="font-label-sm text-label-sm text-zinc-400" id="panelCode">01 // FRONTEND</span>
+<h3 class="font-headline-md text-headline-md text-white space-font" id="panelTitle">01 FRONTEND</h3>
+<p class="font-body-sm text-body-sm text-zinc-300 max-w-md" id="panelDesc">
+                  Component-driven interfaces engineered for speed, accessibility, and strict type safety.
+                </p>
+</div>
+<div class="flex flex-wrap gap-2 md:justify-end" id="panelTools">
+<span class="font-label-sm text-label-sm px-3 py-1.5 rounded bg-zinc-900 border border-white/20 text-white">React</span>
+<span class="font-label-sm text-label-sm px-3 py-1.5 rounded bg-zinc-900 border border-white/20 text-white">TypeScript</span>
+<span class="font-label-sm text-label-sm px-3 py-1.5 rounded bg-zinc-900 border border-white/20 text-white">Next.js</span>
+<span class="font-label-sm text-label-sm px-3 py-1.5 rounded bg-zinc-900 border border-white/20 text-white">Tailwind CSS</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Minimal Vertical Progress Indicator (Left Side of Sticky Viewport, 00-04) -->
+<aside aria-label="Stack layer navigation" class="absolute left-6 top-1/2 -translate-y-1/2 z-30 hidden md:flex flex-col items-start gap-4">
+<button class="progress-dot group flex items-center gap-2.5 focus:outline-none" data-stage="0" type="button">
+<span class="w-2 h-2 rounded-full bg-white transition-all"></span>
+<span class="font-label-sm text-label-sm text-white transition-colors">00</span>
+</button>
+<button class="progress-dot group flex items-center gap-2.5 focus:outline-none" data-stage="1" type="button">
+<span class="w-1.5 h-1.5 rounded-full bg-zinc-700 group-hover:bg-white transition-all"></span>
+<span class="font-label-sm text-label-sm text-zinc-500 group-hover:text-white transition-colors">01</span>
+</button>
+<button class="progress-dot group flex items-center gap-2.5 focus:outline-none" data-stage="2" type="button">
+<span class="w-1.5 h-1.5 rounded-full bg-zinc-700 group-hover:bg-white transition-all"></span>
+<span class="font-label-sm text-label-sm text-zinc-500 group-hover:text-white transition-colors">02</span>
+</button>
+<button class="progress-dot group flex items-center gap-2.5 focus:outline-none" data-stage="3" type="button">
+<span class="w-1.5 h-1.5 rounded-full bg-zinc-700 group-hover:bg-white transition-all"></span>
+<span class="font-label-sm text-label-sm text-zinc-500 group-hover:text-white transition-colors">03</span>
+</button>
+<button class="progress-dot group flex items-center gap-2.5 focus:outline-none" data-stage="4" type="button">
+<span class="w-1.5 h-1.5 rounded-full bg-zinc-700 group-hover:bg-white transition-all"></span>
+<span class="font-label-sm text-label-sm text-zinc-500 group-hover:text-white transition-colors">04</span>
+</button>
+</aside>
+<span class="absolute top-6 right-6 z-20 font-label-sm text-label-sm text-zinc-400 tracking-widest">// TECH STACK</span></div>
+<!-- Snap-Align Spacers for Stages 01, 02, 03, 04 -->
+<div aria-hidden="true" class="h-screen w-full snap-start snap-always pointer-events-none"></div>
+<div aria-hidden="true" class="h-screen w-full snap-start snap-always pointer-events-none"></div>
+<div aria-hidden="true" class="h-screen w-full snap-start snap-always pointer-events-none"></div>
+<div aria-hidden="true" class="h-screen w-full snap-start snap-always pointer-events-none"></div>
+</section>
+<!-- Screen 3B: Achievements (Interactive Trophy Vault) -->
+<section aria-label="Interactive 3D Trophy Vault" class="screen-section relative flex flex-col justify-center items-center px-6 overflow-hidden bg-black" data-screen="03" id="screen-achievements">
+<!-- Subtle Ambient Radial Backdrop -->
+<div class="pointer-events-none absolute inset-0 opacity-20" style="background-image: radial-gradient(circle at 50% 45%, rgba(255, 255, 255, 0.08) 0%, transparent 60%);"></div>
+<div class="relative z-10 w-full max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-12 items-center gap-8 my-auto" id="vault-stage">
+<!-- Left/Center: 3D Rotating Pedestal Carousel (7 cols on desktop) -->
+<div class="lg:col-span-7 relative h-[340px] md:h-[440px] flex items-center justify-center vault-scene select-none cursor-grab active:cursor-grabbing" id="carousel-viewport">
+<!-- Isometric Floor Reference Ring -->
+<div class="pointer-events-none absolute w-[280px] h-[280px] md:w-[360px] md:h-[360px] rounded-full border border-white/15" style="transform: rotateX(72deg) translateY(90px);"></div>
+<div class="pointer-events-none absolute w-[180px] h-[180px] md:w-[240px] md:h-[240px] rounded-full border border-white/10" style="transform: rotateX(72deg) translateY(90px);"></div>
+<!-- 3D Carousel Container -->
+<div class="vault-carousel relative w-full h-full" id="vault-carousel">
+<!-- Pedestals injected by JS -->
+</div>
+</div>
+<!-- Right: Floating Monochrome HUD Card (5 cols on desktop) -->
+<div class="lg:col-span-5 flex flex-col justify-center">
+<div class="bg-zinc-950/85 backdrop-blur-md border border-white/20 rounded-xl p-6 md:p-8 transition-all duration-300" id="hud-card">
+<div class="flex items-center justify-between mb-6 pb-4 border-b border-white/15">
+<span class="font-label-sm text-label-sm text-zinc-400" id="hud-index">ARTIFACT 01 / 04</span>
+<span class="font-label-sm text-label-sm text-white px-2.5 py-1 rounded border border-white/20 bg-black" id="hud-status">VERIFIED</span>
+</div>
+<div class="mb-6">
+<h2 class="space-font font-headline-md text-headline-md text-white mb-2" id="hud-title">
+              3x Hackathon Winner
+            </h2>
+<p class="font-label-lg text-label-lg text-zinc-400" id="hud-org">
+              ETHGlobal &amp; Major League Hacking
+            </p>
+</div>
+<p class="font-body-sm text-body-sm text-zinc-300 mb-6 leading-relaxed" id="hud-desc">
+            Engineered full-stack prototypes under 36-hour constraints, securing 1st place across developer tooling and real-time systems tracks.
+          </p>
+<!-- Impact Metrics Grid -->
+<div class="grid grid-cols-2 gap-4 pt-4 border-t border-white/15">
+<div>
+<p class="font-label-sm text-label-sm text-zinc-400 mb-1">DATE</p>
+<p class="font-label-lg text-label-lg text-white" id="hud-date">2023 — 2024</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-zinc-400 mb-1">IMPACT</p>
+<p class="font-label-lg text-label-lg text-white" id="hud-impact">$18K+ Prizes</p>
+</div>
+</div>
+</div>
+<!-- Step & Prev/Next Controls -->
+<div class="mt-6 flex items-center justify-between">
+<div aria-label="Achievement Steps" class="flex items-center gap-2" role="tablist">
+<button class="step-btn font-label-sm text-label-sm px-3 py-1.5 rounded border transition-all duration-200 active:scale-95" data-step="0" type="button">01</button>
+<button class="step-btn font-label-sm text-label-sm px-3 py-1.5 rounded border transition-all duration-200 active:scale-95" data-step="1" type="button">02</button>
+<button class="step-btn font-label-sm text-label-sm px-3 py-1.5 rounded border transition-all duration-200 active:scale-95" data-step="2" type="button">03</button>
+<button class="step-btn font-label-sm text-label-sm px-3 py-1.5 rounded border transition-all duration-200 active:scale-95" data-step="3" type="button">04</button>
+</div>
+<div class="flex items-center gap-2">
+<button aria-label="Previous Achievement" class="p-2 rounded border border-white/20 bg-zinc-950 hover:border-white text-zinc-400 hover:text-white transition-colors duration-200 active:scale-95 disabled:opacity-30 disabled:cursor-not-allowed disabled:hover:border-white/20 disabled:hover:text-zinc-400" id="prev-btn" type="button">
+<span class="material-symbols-outlined text-[18px] block">arrow_back</span>
+</button>
+<button aria-label="Next Achievement" class="p-2 rounded border border-white/20 bg-zinc-950 hover:border-white text-zinc-400 hover:text-white transition-colors duration-200 active:scale-95 disabled:opacity-30 disabled:cursor-not-allowed disabled:hover:border-white/20 disabled:hover:text-zinc-400" id="next-btn" type="button">
+<span class="material-symbols-outlined text-[18px] block">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- End-of-List Scroll Down Prompt -->
+<div class="mt-4 flex items-center justify-end opacity-0 pointer-events-none transition-opacity duration-300" id="achievements-scroll-down">
+<button class="nav-scroll-trigger inline-flex items-center gap-2 font-label-sm text-label-sm text-white tracking-widest hover:text-zinc-300 transition-colors" data-target="screen-04" type="button">
+<span>SCROLL DOWN ↓</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Screen 4: Contact & Footer (Transition 3 -> 4: 3D Perspective Zoom) -->
+<section class="screen-section relative flex flex-col justify-between pt-24 overflow-hidden" data-screen="04" id="screen-04">
+<div class="reveal-perspective flex-1 flex flex-col justify-center items-center px-6 text-center max-w-[1200px] w-full mx-auto">
+<span class="font-label-sm text-label-sm text-primary mb-4">04 // CONTACT</span>
+<h2 class="font-headline-lg-mobile md:font-display-lg text-headline-lg-mobile md:text-display-lg text-on-surface max-w-2xl">
+          Let's build something extraordinary
+        </h2>
+<a class="mt-8 inline-flex items-center gap-3 bg-inverse-surface text-inverse-on-surface hover:bg-primary-container hover:text-on-primary-container font-label-lg text-label-lg px-6 py-3 rounded-lg transition-colors duration-200 active:scale-95 transition-transform duration-150" href="mailto:hello@gurlalsingh.dev">
+<span>hello@gurlalsingh.dev</span>
+<span class="material-symbols-outlined text-base" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<div class="mt-8 flex items-center gap-6">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors duration-200" href="https://github.com" rel="noopener noreferrer" target="_blank">GitHub</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors duration-200" href="https://linkedin.com" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors duration-200" href="https://x.com" rel="noopener noreferrer" target="_blank">X/Twitter</a>
+</div>
+</div>
+<!-- Minimal Footer -->
+<footer class="bg-surface dark:bg-surface border-t border-outline-variant dark:border-outline-variant w-full">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-[1200px] mx-auto px-6 py-8 w-full gap-4">
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-on-surface-variant">
+            © 2025 Gurlal Singh. All rights reserved.
+          </p>
+<div class="flex items-center gap-6">
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200 active:scale-95 transition-transform duration-150" href="https://github.com" rel="noopener noreferrer" target="_blank">GitHub</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200 active:scale-95 transition-transform duration-150" href="https://linkedin.com" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200 active:scale-95 transition-transform duration-150" href="mailto:hello@gurlalsingh.dev">Email</a>
+</div>
+</div>
+</footer>
+</section>
+</main>
+<script>
+    (function () {
+      const container = document.getElementById('scroll-container');
+      const sections = document.querySelectorAll('.screen-section, .about-pinned-section, .projects-pinned-section, .stack-pinned-section');
+      const navLinks = document.querySelectorAll('.nav-link');
+      const sideDots = document.querySelectorAll('.side-dot');
+      const triggers = document.querySelectorAll('.nav-scroll-trigger');
+      const heroGlow = document.getElementById('hero-glow');
+      const heroSection = document.getElementById('screen-01');
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // Opening Domino-Cascade Transition
+      const dominoOverlay = document.getElementById('dominoOverlay');
+      const dominoRow = document.getElementById('dominoRow');
+      const DOMINO_COUNT = 16;
+      let dominoFadeTimer = null;
+
+      function runDominoCascade() {
+        if (!dominoOverlay || !dominoRow || prefersReducedMotion) {
+          if (dominoOverlay) dominoOverlay.classList.add('domino-fade-out');
+          runDecryption();
+          return;
+        }
+
+        clearTimeout(dominoFadeTimer);
+        dominoOverlay.classList.remove('domino-fade-out');
+        dominoRow.innerHTML = '';
+
+        // Build upright white rectangular blocks
+        let cumulativeDelay = 0.22; // initial beat before first domino tips
+        for (let i = 0; i < DOMINO_COUNT; i++) {
+          const block = document.createElement('div');
+          block.className = 'domino-block';
+          block.style.animationDelay = `${cumulativeDelay.toFixed(3)}s`;
+          dominoRow.appendChild(block);
+
+          // Accelerating domino chain reaction: step shrinks from ~140ms down to ~42ms
+          const progress = i / (DOMINO_COUNT - 1);
+          const step = 0.14 - progress * 0.098;
+          cumulativeDelay += step;
+        }
+
+        // Trigger cascade on next frame
+        requestAnimationFrame(() => {
+          const blocks = dominoRow.querySelectorAll('.domino-block');
+          blocks.forEach((b) => b.classList.add('domino-falling'));
+        });
+
+        // Fade out overlay after ~2.35s as the cascade finishes, then reveal hero name
+        dominoFadeTimer = setTimeout(() => {
+          dominoOverlay.classList.add('domino-fade-out');
+          runDecryption();
+        }, 2350);
+      }
+
+      // ASCII Decryption Matrix Animation on Hero Title
+      const decryptTarget = document.getElementById('decryptTarget');
+      const replayDecryptBtn = document.getElementById('replayDecryptBtn');
+      const decryptSpeedSlider = document.getElementById('decryptSpeedSlider');
+      const finalPhrase = 'GURLAL\nSINGH';
+      const possibleChars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%^&*_+-=[]{}|;:<>?';
+      let decryptInterval = null;
+
+      function getDecryptIntervalMs() {
+        const val = decryptSpeedSlider ? Number(decryptSpeedSlider.value) : 25;
+        // Map 1 (Slow) -> 120ms, 25 (Initial deliberate) -> 95ms, 100 (Fast) -> 18ms
+        return Math.round(120 - ((val - 1) / 99) * 102);
+      }
+
+      function runDecryption() {
+        if (!decryptTarget) return;
+        if (prefersReducedMotion) {
+          decryptTarget.innerHTML = 'GURLAL<br/>SINGH';
+          return;
+        }
+        clearInterval(decryptInterval);
+        let iteration = 0;
+        const intervalMs = getDecryptIntervalMs();
+
+        decryptInterval = setInterval(() => {
+          const decoded = finalPhrase
+            .split('')
+            .map((char, index) => {
+              if (char === '\n') return '<br/>';
+              if (index < iteration) {
+                return finalPhrase[index];
+              }
+              return possibleChars[Math.floor(Math.random() * possibleChars.length)];
+            })
+            .join('');
+
+          decryptTarget.innerHTML = decoded;
+
+          if (iteration >= finalPhrase.length) {
+            clearInterval(decryptInterval);
+            decryptTarget.innerHTML = 'GURLAL<br/>SINGH';
+          }
+          iteration += 1 / 3;
+        }, intervalMs);
+      }
+
+      if (replayDecryptBtn) {
+        replayDecryptBtn.addEventListener('click', runDominoCascade);
+      }
+      runDominoCascade();
+
+      // Mouse-tracking radial glow on Screen 1
+      if (heroSection && heroGlow && !prefersReducedMotion) {
+        heroSection.addEventListener('mousemove', (e) => {
+          const rect = heroSection.getBoundingClientRect();
+          const x = ((e.clientX - rect.left) / rect.width) * 100;
+          const y = ((e.clientY - rect.top) / rect.height) * 100;
+          heroGlow.style.background = `radial-gradient(600px circle at ${x}% ${y}%, rgba(255, 255, 255, 0.10), transparent 65%)`;
+        });
+      }
+
+      // Interactive Particle Magnetic Assembly on Screen 1
+      const canvas = document.getElementById('particleCanvas');
+      let surgeParticles = () => {};
+
+      if (canvas && heroSection && !prefersReducedMotion) {
+        const ctx = canvas.getContext('2d');
+        let width = canvas.width = heroSection.clientWidth;
+        let height = canvas.height = heroSection.clientHeight;
+        let mouse = { x: -1000, y: -1000, radius: 140 };
+        let particles = [];
+
+        class Particle {
+          constructor(originX, originY) {
+            this.originX = originX;
+            this.originY = originY;
+            this.x = Math.random() * width;
+            this.y = Math.random() * height;
+            this.vx = (Math.random() - 0.5) * 4;
+            this.vy = (Math.random() - 0.5) * 4;
+            this.size = Math.random() * 2 + 1;
+            this.color = Math.random() > 0.78 ? '#d4d4d8' : '#ffffff';
+            this.friction = 0.88;
+            this.spring = 0.04;
+          }
+
+          update() {
+            const dx = this.originX - this.x;
+            const dy = this.originY - this.y;
+            this.vx += dx * this.spring;
+            this.vy += dy * this.spring;
+
+            const mdx = this.x - mouse.x;
+            const mdy = this.y - mouse.y;
+            const dist = Math.sqrt(mdx * mdx + mdy * mdy);
+            if (dist < mouse.radius) {
+              const force = (mouse.radius - dist) / mouse.radius;
+              const angle = Math.atan2(mdy, mdx);
+              this.vx += Math.cos(angle) * force * 15;
+              this.vy += Math.sin(angle) * force * 15;
+            }
+
+            this.vx *= this.friction;
+            this.vy *= this.friction;
+            this.x += this.vx;
+            this.y += this.vy;
+          }
+
+          draw() {
+            ctx.fillStyle = this.color;
+            ctx.beginPath();
+            ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+            ctx.fill();
+          }
+        }
+
+        function initParticles() {
+          particles = [];
+          const particleCount = Math.min(600, Math.floor(width / 3));
+          const cx = width / 2;
+          const cy = height / 2;
+
+          for (let i = 0; i < particleCount; i++) {
+            const angle = Math.random() * Math.PI * 2;
+            const radius = Math.random() * (width * 0.4);
+            const ox = cx + Math.cos(angle) * radius * (Math.random() > 0.4 ? 1 : 0.4);
+            const oy = cy + Math.sin(angle) * (radius * 0.3);
+            particles.push(new Particle(ox, oy));
+          }
+        }
+
+        surgeParticles = function () {
+          const cx = width / 2;
+          const cy = height / 2;
+          particles.forEach((p) => {
+            const dx = p.x - cx;
+            const dy = p.y - cy;
+            const dist = Math.sqrt(dx * dx + dy * dy) || 1;
+            const force = 26 + Math.random() * 24;
+            p.vx += (dx / dist) * force;
+            p.vy += (dy / dist) * force;
+          });
+        };
+
+        function animate() {
+          ctx.clearRect(0, 0, width, height);
+
+          for (let i = 0; i < particles.length; i += 3) {
+            for (let j = i + 1; j < particles.length; j += 6) {
+              const dx = particles[i].x - particles[j].x;
+              const dy = particles[i].y - particles[j].y;
+              const dist = Math.sqrt(dx * dx + dy * dy);
+              if (dist < 60) {
+                ctx.strokeStyle = `rgba(255, 255, 255, ${0.14 - dist / 430})`;
+                ctx.lineWidth = 0.5;
+                ctx.beginPath();
+                ctx.moveTo(particles[i].x, particles[i].y);
+                ctx.lineTo(particles[j].x, particles[j].y);
+                ctx.stroke();
+              }
+            }
+          }
+
+          particles.forEach((p) => {
+            p.update();
+            p.draw();
+          });
+
+          requestAnimationFrame(animate);
+        }
+
+        initParticles();
+        animate();
+
+        window.addEventListener('resize', () => {
+          width = canvas.width = heroSection.clientWidth;
+          height = canvas.height = heroSection.clientHeight;
+          initParticles();
+        });
+
+        heroSection.addEventListener('mousemove', (e) => {
+          const rect = heroSection.getBoundingClientRect();
+          mouse.x = e.clientX - rect.left;
+          mouse.y = e.clientY - rect.top;
+        });
+
+        heroSection.addEventListener('mouseleave', () => {
+          mouse.x = -1000;
+          mouse.y = -1000;
+        });
+
+        heroSection.addEventListener('click', (e) => {
+          if (e.target.closest('#tttContainer') && document.getElementById('tttContainer').classList.contains('ttt-active')) {
+            return;
+          }
+          const rect = heroSection.getBoundingClientRect();
+          const clickX = e.clientX - rect.left;
+          const clickY = e.clientY - rect.top;
+          particles.forEach((p) => {
+            const dx = p.x - clickX;
+            const dy = p.y - clickY;
+            const dist = Math.sqrt(dx * dx + dy * dy) || 1;
+            const force = 300 / dist;
+            p.vx += (dx / dist) * force;
+            p.vy += (dy / dist) * force;
+          });
+        });
+      }
+
+      // Crazy Forward & Reverse Transition: Portfolio <-> Tic-Tac-Toe
+      const playGameBtn = document.getElementById('playGameBtn');
+      const backPortfolioBtn = document.getElementById('btn-back-portfolio');
+      const tttContainer = document.getElementById('tttContainer');
+      let transitionTimeout = null;
+
+      function enterGameMode() {
+        if (!heroSection || !tttContainer) return;
+        clearTimeout(transitionTimeout);
+        surgeParticles();
+        heroSection.classList.add('hero-crazy-exit');
+
+        transitionTimeout = setTimeout(() => {
+          tttContainer.classList.add('ttt-active');
+          tttContainer.setAttribute('aria-hidden', 'false');
+        }, prefersReducedMotion ? 50 : 420);
+      }
+
+      function exitGameMode() {
+        if (!heroSection || !tttContainer) return;
+        clearTimeout(transitionTimeout);
+        surgeParticles();
+        tttContainer.classList.remove('ttt-active');
+        tttContainer.setAttribute('aria-hidden', 'true');
+
+        transitionTimeout = setTimeout(() => {
+          heroSection.classList.remove('hero-crazy-exit');
+        }, prefersReducedMotion ? 50 : 320);
+      }
+
+      if (playGameBtn) {
+        playGameBtn.addEventListener('click', enterGameMode);
+      }
+      if (backPortfolioBtn) {
+        backPortfolioBtn.addEventListener('click', exitGameMode);
+      }
+
+      // Interactive Tic-Tac-Toe vs Computer AI
+      const WINNING_COMBOS = [
+        [0, 1, 2], [3, 4, 5], [6, 7, 8],
+        [0, 3, 6], [1, 4, 7], [2, 5, 8],
+        [0, 4, 8], [2, 4, 6]
+      ];
+
+      let board = Array(9).fill(null);
+      let isPlayerTurn = true;
+      let isGameOver = false;
+      let round = 1;
+      let scores = { player: 0, draws: 0, computer: 0 };
+      let aiTimeout = null;
+
+      const boardEl = document.getElementById('board');
+      const statusTextEl = document.getElementById('status-text');
+      const statusDotEl = document.getElementById('status-dot');
+      const roundIndicatorEl = document.getElementById('round-indicator');
+      const scorePlayerEl = document.getElementById('score-player');
+      const scoreDrawsEl = document.getElementById('score-draws');
+      const scoreComputerEl = document.getElementById('score-computer');
+      const btnRegame = document.getElementById('btn-regame');
+      const btnResetScores = document.getElementById('btn-reset-scores');
+
+      const SVG_X = `
+        <svg class="w-9 h-9 mark-animate" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <line x1="8" y1="8" x2="32" y2="32" stroke="currentColor" stroke-width="2.75" stroke-linecap="square"/>
+          <line x1="32" y1="8" x2="8" y2="32" stroke="currentColor" stroke-width="2.75" stroke-linecap="square"/>
+        </svg>
+      `;
+
+      const SVG_O = `
+        <svg class="w-9 h-9 mark-animate" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="12" stroke="currentColor" stroke-width="2.75"/>
+        </svg>
+      `;
+
+      function renderBoard() {
+        if (!boardEl) return;
+        boardEl.innerHTML = '';
+        for (let i = 0; i < 9; i++) {
+          const cell = document.createElement('button');
+          cell.type = 'button';
+          cell.dataset.index = i;
+          cell.setAttribute('aria-label', `Cell ${i + 1}`);
+          cell.className = [
+            'aspect-square w-full rounded-lg border border-white/15 bg-zinc-950/90',
+            'flex items-center justify-center text-white transition-all duration-150',
+            'hover:border-white/50 hover:bg-zinc-900 focus:outline-none focus:border-white',
+            'disabled:cursor-default'
+          ].join(' ');
+
+          if (board[i] === 'X') {
+            cell.innerHTML = SVG_X;
+            cell.disabled = true;
+          } else if (board[i] === 'O') {
+            cell.innerHTML = SVG_O;
+            cell.disabled = true;
+          } else if (isGameOver || !isPlayerTurn) {
+            cell.disabled = true;
+          }
+
+          cell.addEventListener('click', () => handleCellClick(i));
+          boardEl.appendChild(cell);
+        }
+      }
+
+      function checkWinner(currentBoard) {
+        for (const combo of WINNING_COMBOS) {
+          const [a, b, c] = combo;
+          if (currentBoard[a] && currentBoard[a] === currentBoard[b] && currentBoard[a] === currentBoard[c]) {
+            return { winner: currentBoard[a], line: combo };
+          }
+        }
+        if (currentBoard.every(cell => cell !== null)) {
+          return { winner: 'DRAW', line: null };
+        }
+        return null;
+      }
+
+      function highlightWinningLine(line) {
+        if (!line || !boardEl) return;
+        const cells = boardEl.querySelectorAll('button');
+        cells.forEach((cell, idx) => {
+          if (line.includes(idx)) {
+            cell.classList.remove('bg-zinc-950/90', 'border-white/15', 'text-white');
+            cell.classList.add('bg-white', 'border-white', 'text-black');
+          } else {
+            cell.classList.add('opacity-35');
+          }
+        });
+      }
+
+      function updateStatus(text, isThinking = false) {
+        if (statusTextEl) statusTextEl.textContent = text;
+        if (statusDotEl) {
+          statusDotEl.className = isThinking
+            ? 'w-2 h-2 rounded-full bg-zinc-400 animate-pulse'
+            : 'w-2 h-2 rounded-full bg-white';
+        }
+      }
+
+      function updateScoreboard() {
+        if (scorePlayerEl) scorePlayerEl.textContent = scores.player;
+        if (scoreDrawsEl) scoreDrawsEl.textContent = scores.draws;
+        if (scoreComputerEl) scoreComputerEl.textContent = scores.computer;
+      }
+
+      function handleCellClick(index) {
+        if (isGameOver || !isPlayerTurn || board[index] !== null) return;
+
+        board[index] = 'X';
+        renderBoard();
+
+        const result = checkWinner(board);
+        if (result) {
+          endGame(result);
+          return;
+        }
+
+        isPlayerTurn = false;
+        updateStatus('Computer Thinking...', true);
+        renderBoard();
+
+        aiTimeout = setTimeout(() => {
+          makeAIMove();
+        }, 420);
+      }
+
+      function findBestMove(currentBoard, mark) {
+        for (const [a, b, c] of WINNING_COMBOS) {
+          const vals = [currentBoard[a], currentBoard[b], currentBoard[c]];
+          const markCount = vals.filter(v => v === mark).length;
+          const emptyCount = vals.filter(v => v === null).length;
+          if (markCount === 2 && emptyCount === 1) {
+            if (currentBoard[a] === null) return a;
+            if (currentBoard[b] === null) return b;
+            if (currentBoard[c] === null) return c;
+          }
+        }
+        return -1;
+      }
+
+      function makeAIMove() {
+        if (isGameOver) return;
+
+        let move = findBestMove(board, 'O');
+        if (move === -1) move = findBestMove(board, 'X');
+        if (move === -1 && board[4] === null) move = 4;
+        if (move === -1) {
+          const corners = [0, 2, 6, 8].filter(i => board[i] === null);
+          if (corners.length > 0) {
+            move = corners[Math.floor(Math.random() * corners.length)];
+          }
+        }
+        if (move === -1) {
+          const sides = [1, 3, 5, 7].filter(i => board[i] === null);
+          if (sides.length > 0) {
+            move = sides[Math.floor(Math.random() * sides.length)];
+          }
+        }
+
+        if (move !== -1) {
+          board[move] = 'O';
+        }
+
+        const result = checkWinner(board);
+        if (result) {
+          renderBoard();
+          endGame(result);
+          return;
+        }
+
+        isPlayerTurn = true;
+        updateStatus('Your Turn (X)', false);
+        renderBoard();
+      }
+
+      function endGame(result) {
+        isGameOver = true;
+        if (result.winner === 'X') {
+          scores.player += 1;
+          updateStatus('You Win!', false);
+          highlightWinningLine(result.line);
+        } else if (result.winner === 'O') {
+          scores.computer += 1;
+          updateStatus('Computer Wins!', false);
+          highlightWinningLine(result.line);
+        } else {
+          scores.draws += 1;
+          updateStatus('Draw!', false);
+        }
+        updateScoreboard();
+      }
+
+      function startNewRound() {
+        if (aiTimeout) {
+          clearTimeout(aiTimeout);
+          aiTimeout = null;
+        }
+        board = Array(9).fill(null);
+        isPlayerTurn = true;
+        isGameOver = false;
+        round += 1;
+        if (roundIndicatorEl) {
+          roundIndicatorEl.textContent = `ROUND ${String(round).padStart(2, '0')}`;
+        }
+        updateStatus('Your Turn (X)', false);
+        renderBoard();
+      }
+
+      function resetAllScores() {
+        scores = { player: 0, draws: 0, computer: 0 };
+        round = 0;
+        updateScoreboard();
+        startNewRound();
+      }
+
+      if (btnRegame) btnRegame.addEventListener('click', startNewRound);
+      if (btnResetScores) btnResetScores.addEventListener('click', resetAllScores);
+      renderBoard();
+
+      // Scroll-Driven Word-by-Word Reveal (About Section)
+      const aboutSection = document.getElementById('screen-about');
+      const statementEl = document.getElementById('reveal-statement');
+      const aboutProgressBar = document.getElementById('about-progress-bar');
+      const aboutProgressPercent = document.getElementById('about-progress-percent');
+      const aboutScrollIndicator = document.getElementById('about-scroll-indicator');
+      const wordCounter = document.getElementById('word-counter');
+      const wordTotal = document.getElementById('word-total');
+      let wordSpans = [];
+
+      if (statementEl) {
+        const rawText = statementEl.textContent.trim();
+        const words = rawText.split(/\s+/);
+        statementEl.innerHTML = '';
+
+        wordSpans = words.map((word, index) => {
+          const span = document.createElement('span');
+          span.textContent = word;
+          span.className = 'reveal-word';
+          statementEl.appendChild(span);
+          if (index < words.length - 1) {
+            statementEl.appendChild(document.createTextNode(' '));
+          }
+          return span;
+        });
+
+        if (wordTotal) {
+          wordTotal.textContent = String(wordSpans.length).padStart(2, '0');
+        }
+      }
+
+      function updateAboutReveal() {
+        if (!aboutSection || !wordSpans.length) return;
+        const sectionTop = aboutSection.offsetTop;
+        const scrollableDistance = Math.max(1, aboutSection.offsetHeight - container.clientHeight);
+        const scrolled = Math.max(0, container.scrollTop - sectionTop);
+        const progress = Math.min(1, Math.max(0, scrolled / scrollableDistance));
+
+        const pct = Math.round(progress * 100);
+        if (aboutProgressBar) aboutProgressBar.style.width = pct + '%';
+        if (aboutProgressPercent) aboutProgressPercent.textContent = String(pct).padStart(2, '0') + '%';
+
+        if (aboutScrollIndicator) {
+          aboutScrollIndicator.style.opacity = progress > 0.04 ? '0' : '1';
+        }
+
+        const totalWords = wordSpans.length;
+        const activeCount = Math.floor(progress * totalWords);
+        if (wordCounter) wordCounter.textContent = String(activeCount).padStart(2, '0');
+
+        wordSpans.forEach((span, idx) => {
+          if (idx < activeCount) {
+            span.classList.add('is-active');
+          } else {
+            span.classList.remove('is-active');
+          }
+        });
+      }
+
+      // Scroll-Pinned Projects Showcase Animation
+      const projectsSection = document.getElementById('screen-02');
+      const projectSlides = document.querySelectorAll('.project-slide');
+      const projectCounter = document.getElementById('project-counter');
+      const projectDots = document.querySelectorAll('.project-dot');
+      let scrollRaf = null;
+
+      function updatePinnedProjects() {
+        if (!projectsSection || !projectSlides.length) return;
+        const sectionTop = projectsSection.offsetTop;
+        const scrollableHeight = Math.max(1, projectsSection.offsetHeight - container.clientHeight);
+        const progress = Math.max(0, Math.min(1, (container.scrollTop - sectionTop) / scrollableHeight));
+        const exactIndex = progress * (projectSlides.length - 1);
+        const activeIndex = Math.round(exactIndex);
+
+        projectSlides.forEach((slide, i) => {
+          const delta = exactIndex - i;
+          const translateY = -delta * 90;
+          const opacity = Math.max(0, 1 - Math.abs(delta) * 1.75);
+
+          slide.style.transform = `translateY(${translateY.toFixed(1)}px)`;
+          slide.style.opacity = opacity.toFixed(3);
+          slide.style.pointerEvents = Math.abs(delta) < 0.35 ? 'auto' : 'none';
+        });
+
+        if (projectCounter) {
+          projectCounter.textContent = `${String(activeIndex + 1).padStart(2, '0')} / ${String(projectSlides.length).padStart(2, '0')}`;
+        }
+
+        projectDots.forEach((dot, i) => {
+          const isMatch = i === activeIndex;
+          dot.classList.toggle('w-5', isMatch);
+          dot.classList.toggle('bg-white', isMatch);
+          dot.classList.toggle('w-2', !isMatch);
+          dot.classList.toggle('bg-white/25', !isMatch);
+        });
+      }
+
+      // Scroll-Driven Isometric 4-Layer Tech Stack (Screen 03)
+      const layerData = {
+        1: {
+          id: '01',
+          code: '01 // FRONTEND',
+          title: '01 FRONTEND',
+          desc: 'Component-driven interfaces engineered for speed, accessibility, and strict type safety.',
+          tools: ['React', 'TypeScript', 'Next.js', 'Tailwind CSS']
+        },
+        2: {
+          id: '02',
+          code: '02 // MOTION & 3D',
+          title: '02 MOTION & 3D',
+          desc: 'Hardware-accelerated spatial experiences, shaders, and choreographed micro-interactions.',
+          tools: ['Three.js', 'GSAP', 'Framer Motion', 'WebGL']
+        },
+        3: {
+          id: '03',
+          code: '03 // BACKEND & DB',
+          title: '03 BACKEND & DB',
+          desc: 'Resilient APIs, data pipelines, and relational schemas built for low-latency scale.',
+          tools: ['Node.js', 'Python', 'PostgreSQL', 'GraphQL']
+        },
+        4: {
+          id: '04',
+          code: '04 // DEVOPS & TOOLS',
+          title: '04 DEVOPS & TOOLS',
+          desc: 'Containerized deployments, automated CI/CD workflows, and cloud infrastructure.',
+          tools: ['Docker', 'Git', 'AWS', 'CI/CD']
+        }
+      };
+
+      const stackShowcase = document.getElementById('screen-03');
+      const isoStack = document.getElementById('isoStack');
+      const slabs = document.querySelectorAll('.iso-slab');
+      const pillars = document.querySelectorAll('.iso-pillar');
+      const stageBadge = document.getElementById('stageStateBadge');
+      const overviewPrompt = document.getElementById('overviewPrompt');
+      const layerPanel = document.getElementById('layerPanel');
+      const panelCode = document.getElementById('panelCode');
+      const panelTitle = document.getElementById('panelTitle');
+      const panelDesc = document.getElementById('panelDesc');
+      const panelTools = document.getElementById('panelTools');
+      const progressDots = document.querySelectorAll('.progress-dot');
+
+      const zOverview = { '04': 0, '03': 28, '02': 56, '01': 84 };
+      const zExploded = { '04': 0, '03': 420, '02': 840, '01': 1260 };
+      let currentStage = -1;
+
+      function applyStage(stage) {
+        if (!isoStack || stage === currentStage) return;
+        currentStage = stage;
+
+        if (stage === 0) {
+          isoStack.style.transform = 'rotateX(56deg) rotateZ(-42deg) scale(1)';
+          slabs.forEach((slab) => {
+            const id = slab.dataset.layer;
+            slab.style.transform = `translateZ(${zOverview[id]}px)`;
+            slab.style.opacity = '1';
+            slab.style.pointerEvents = 'auto';
+            slab.style.borderColor = id === '01' ? 'rgba(255, 255, 255, 0.45)' : 'rgba(255, 255, 255, 0.25)';
+            slab.style.boxShadow = 'none';
+            const dot = slab.querySelector('.slab-dot');
+            if (dot) dot.className = id === '01'
+              ? 'w-2.5 h-2.5 rounded-full bg-white transition-colors slab-dot'
+              : 'w-2.5 h-2.5 rounded-full bg-white/40 transition-colors slab-dot';
+          });
+          pillars.forEach((p) => {
+            p.style.height = '84px';
+            p.style.opacity = '0.25';
+          });
+
+          if (stageBadge) stageBadge.textContent = 'OVERVIEW // 4 LAYERS';
+          if (overviewPrompt) overviewPrompt.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-2');
+          if (layerPanel) layerPanel.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
+        } else {
+          const activeLayer = layerData[stage];
+          isoStack.style.transform = `rotateX(54deg) rotateZ(-42deg) scale(1.08) translateZ(${-zExploded[activeLayer.id]}px)`;
+
+          slabs.forEach((slab) => {
+            const id = slab.dataset.layer;
+            const isActive = id === activeLayer.id;
+            slab.style.transform = `translateZ(${zExploded[id]}px)${isActive ? ' scale(1.03)' : ''}`;
+            slab.style.opacity = isActive ? '1' : '0';
+            slab.style.pointerEvents = isActive ? 'auto' : 'none';
+            slab.style.borderColor = isActive ? '#ffffff' : 'rgba(255, 255, 255, 0.2)';
+            slab.style.boxShadow = isActive ? '0 0 36px rgba(255, 255, 255, 0.16)' : 'none';
+            const dot = slab.querySelector('.slab-dot');
+            if (dot) {
+              dot.className = isActive
+                ? 'w-2.5 h-2.5 rounded-full bg-white transition-colors slab-dot'
+                : 'w-2.5 h-2.5 rounded-full bg-white/30 transition-colors slab-dot';
+            }
+          });
+
+          pillars.forEach((p) => {
+            p.style.height = '1260px';
+            p.style.opacity = '0';
+          });
+
+          if (stageBadge) stageBadge.textContent = activeLayer.code;
+          if (overviewPrompt) overviewPrompt.classList.add('opacity-0', 'pointer-events-none', 'translate-y-2');
+          if (layerPanel) layerPanel.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
+
+          if (panelCode) panelCode.textContent = activeLayer.code;
+          if (panelTitle) panelTitle.textContent = activeLayer.title;
+          if (panelDesc) panelDesc.textContent = activeLayer.desc;
+          if (panelTools) {
+            panelTools.innerHTML = activeLayer.tools
+              .map((t) => `<span class="font-label-sm text-label-sm px-3 py-1.5 rounded bg-zinc-900 border border-white/20 text-white">${t}</span>`)
+              .join('');
+          }
+        }
+
+        progressDots.forEach((btn) => {
+          const dotStage = Number(btn.dataset.stage);
+          const dot = btn.querySelector('span:first-child');
+          const label = btn.querySelector('span:last-child');
+          if (dotStage === stage) {
+            if (label) label.className = 'font-label-sm text-label-sm text-white transition-colors';
+            if (dot) dot.className = 'w-2 h-2 rounded-full bg-white transition-all';
+          } else {
+            if (label) label.className = 'font-label-sm text-label-sm text-zinc-500 group-hover:text-white transition-colors';
+            if (dot) dot.className = 'w-1.5 h-1.5 rounded-full bg-zinc-700 group-hover:bg-white transition-all';
+          }
+        });
+      }
+
+      function updatePinnedStack() {
+        if (!stackShowcase) return;
+        const sectionTop = stackShowcase.offsetTop;
+        const totalScrollable = Math.max(1, stackShowcase.offsetHeight - container.clientHeight);
+        const progress = Math.max(0, Math.min(1, (container.scrollTop - sectionTop) / totalScrollable));
+
+        let stage = 0;
+        if (progress < 0.14) stage = 0;
+        else if (progress < 0.36) stage = 1;
+        else if (progress < 0.58) stage = 2;
+        else if (progress < 0.80) stage = 3;
+        else stage = 4;
+
+        applyStage(stage);
+      }
+
+      function scrollToStage(stage) {
+        if (!stackShowcase) return;
+        const totalScrollable = Math.max(1, stackShowcase.offsetHeight - container.clientHeight);
+        const targets = [0, 0.25, 0.50, 0.75, 1.0];
+        const targetY = stackShowcase.offsetTop + totalScrollable * targets[stage];
+        container.scrollTo({
+          top: targetY,
+          behavior: prefersReducedMotion ? 'auto' : 'smooth'
+        });
+      }
+
+      progressDots.forEach((btn) => {
+        btn.addEventListener('click', () => scrollToStage(Number(btn.dataset.stage)));
+      });
+      slabs.forEach((slab) => {
+        slab.addEventListener('click', () => scrollToStage(Number(slab.dataset.layer)));
+      });
+      applyStage(0);
+
+      // Interactive Trophy Vault (Achievements Section)
+      const achievements = [
+        {
+          id: "01",
+          title: "3x Hackathon Winner",
+          org: "ETHGlobal & Major League Hacking",
+          date: "2023 — 2024",
+          impact: "$18K+ Prizes",
+          icon: "trophy",
+          desc: "Engineered full-stack prototypes under 36-hour constraints, securing 1st place across developer tooling and real-time systems tracks."
+        },
+        {
+          id: "02",
+          title: "500+ LeetCode Solved",
+          org: "Competitive Programming",
+          date: "2022 — 2025",
+          impact: "Top 4.2% Global",
+          icon: "code_blocks",
+          desc: "Mastered dynamic programming, graph algorithms, and system optimization with a consistent 1900+ contest rating."
+        },
+        {
+          id: "03",
+          title: "Tech Club Lead",
+          org: "University Engineering Society",
+          date: "2023 — 2024",
+          impact: "400+ Members",
+          icon: "hub",
+          desc: "Directed weekly systems workshops, mentored 25+ student builders, and organized the annual flagship campus hackathon."
+        },
+        {
+          id: "04",
+          title: "Open Source Contributor",
+          org: "Core Web & Tooling Ecosystems",
+          date: "2022 — Present",
+          impact: "1.2K+ GitHub Stars",
+          icon: "terminal",
+          desc: "Authored performance-critical PRs, TypeScript utilities, and accessible UI primitives adopted by production engineering teams."
+        }
+      ];
+
+      let activeAchievementIndex = 0;
+      let currentVaultRotation = 0;
+      const totalAchievements = achievements.length;
+      const vaultAngleStep = 360 / totalAchievements;
+      const vaultRadius = window.innerWidth < 768 ? 135 : 185;
+
+      const achievementsSection = document.getElementById("screen-achievements");
+      const carouselEl = document.getElementById("vault-carousel");
+      const viewportEl = document.getElementById("carousel-viewport");
+      const hudCard = document.getElementById("hud-card");
+      const hudIndex = document.getElementById("hud-index");
+      const hudTitle = document.getElementById("hud-title");
+      const hudOrg = document.getElementById("hud-org");
+      const hudDesc = document.getElementById("hud-desc");
+      const hudDate = document.getElementById("hud-date");
+      const hudImpact = document.getElementById("hud-impact");
+      const stepButtons = document.querySelectorAll(".step-btn");
+      const prevBtn = document.getElementById("prev-btn");
+      const nextBtn = document.getElementById("next-btn");
+      const scrollDownPrompt = document.getElementById("achievements-scroll-down");
+
+      function renderPedestals() {
+        if (!carouselEl) return;
+        carouselEl.innerHTML = "";
+        achievements.forEach((item, idx) => {
+          const angle = idx * vaultAngleStep;
+          const slot = document.createElement("button");
+          slot.type = "button";
+          slot.setAttribute("aria-label", item.title);
+          slot.className = "pedestal-slot group focus:outline-none";
+          slot.style.transform = `translate(-50%, -50%) rotateY(${angle}deg) translateZ(${vaultRadius}px)`;
+
+          slot.innerHTML = `
+            <div class="flex flex-col items-center">
+              <div class="artifact-float mb-4 relative flex items-center justify-center w-20 h-20 md:w-24 md:h-24 rounded-xl border transition-all duration-300 backdrop-blur-md artifact-box" data-idx="${idx}">
+                <span class="material-symbols-outlined text-[32px] md:text-[38px] transition-colors duration-300">${item.icon}</span>
+                <span class="absolute -top-2.5 -right-2.5 font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-black border border-white/25 text-zinc-400">${item.id}</span>
+              </div>
+              <div class="pedestal-base w-24 h-24 md:w-28 md:h-28 rounded-lg border transition-all duration-300 flex items-center justify-center pedestal-plate" data-idx="${idx}">
+                <div class="w-12 h-12 rounded border border-white/15"></div>
+              </div>
+              <span class="mt-4 font-label-sm text-label-sm tracking-wider transition-colors duration-300 pedestal-label" data-idx="${idx}">
+                ${item.title}
+              </span>
+            </div>
+          `;
+
+          slot.addEventListener("click", () => selectAchievement(idx));
+          carouselEl.appendChild(slot);
+        });
+      }
+
+      function updateVaultUI() {
+        if (!carouselEl) return;
+        carouselEl.style.transform = `rotateY(${currentVaultRotation}deg)`;
+
+        const slots = carouselEl.querySelectorAll(".pedestal-slot");
+        slots.forEach((slot, idx) => {
+          const isActive = idx === activeAchievementIndex;
+          const box = slot.querySelector(".artifact-box");
+          const plate = slot.querySelector(".pedestal-plate");
+          const label = slot.querySelector(".pedestal-label");
+
+          if (isActive) {
+            slot.style.opacity = "1";
+            slot.style.zIndex = "20";
+            box.className = "artifact-float mb-4 relative flex items-center justify-center w-20 h-20 md:w-24 md:h-24 rounded-xl border border-white bg-zinc-900/90 text-white transition-all duration-300 backdrop-blur-md artifact-box";
+            plate.className = "pedestal-base w-24 h-24 md:w-28 md:h-28 rounded-lg border border-white/80 bg-zinc-900/60 transition-all duration-300 flex items-center justify-center pedestal-plate";
+            label.className = "mt-4 font-label-sm text-label-sm tracking-wider text-white transition-colors duration-300 pedestal-label";
+          } else {
+            slot.style.opacity = "0.45";
+            slot.style.zIndex = "1";
+            box.className = "artifact-float mb-4 relative flex items-center justify-center w-20 h-20 md:w-24 md:h-24 rounded-xl border border-white/20 bg-zinc-950/60 text-zinc-400 group-hover:border-white/60 group-hover:text-white transition-all duration-300 backdrop-blur-md artifact-box";
+            plate.className = "pedestal-base w-24 h-24 md:w-28 md:h-28 rounded-lg border border-white/15 bg-black/40 transition-all duration-300 flex items-center justify-center pedestal-plate";
+            label.className = "mt-4 font-label-sm text-label-sm tracking-wider text-zinc-400 group-hover:text-white transition-colors duration-300 pedestal-label";
+          }
+        });
+
+        const current = achievements[activeAchievementIndex];
+        if (hudIndex) hudIndex.textContent = `ARTIFACT ${current.id} / 0${totalAchievements}`;
+        if (hudTitle) hudTitle.textContent = current.title;
+        if (hudOrg) hudOrg.textContent = current.org;
+        if (hudDesc) hudDesc.textContent = current.desc;
+        if (hudDate) hudDate.textContent = current.date;
+        if (hudImpact) hudImpact.textContent = current.impact;
+
+        if (hudCard) {
+          hudCard.classList.remove("hud-enter");
+          void hudCard.offsetWidth;
+          hudCard.classList.add("hud-enter");
+        }
+
+        stepButtons.forEach((btn, idx) => {
+          if (idx === activeAchievementIndex) {
+            btn.className = "step-btn font-label-sm text-label-sm px-3 py-1.5 rounded border border-white bg-white text-black transition-all duration-200 active:scale-95";
+          } else {
+            btn.className = "step-btn font-label-sm text-label-sm px-3 py-1.5 rounded border border-white/20 bg-zinc-950 text-zinc-400 hover:border-white/60 hover:text-white transition-all duration-200 active:scale-95";
+          }
+        });
+
+        if (prevBtn) prevBtn.disabled = activeAchievementIndex === 0;
+        if (nextBtn) nextBtn.disabled = activeAchievementIndex === totalAchievements - 1;
+
+        if (scrollDownPrompt) {
+          const isLast = activeAchievementIndex === totalAchievements - 1;
+          scrollDownPrompt.classList.toggle("opacity-0", !isLast);
+          scrollDownPrompt.classList.toggle("pointer-events-none", !isLast);
+        }
+      }
+
+      function selectAchievement(targetIdx) {
+        if (targetIdx < 0 || targetIdx >= totalAchievements || targetIdx === activeAchievementIndex) return;
+        const diff = targetIdx - activeAchievementIndex;
+        activeAchievementIndex = targetIdx;
+        currentVaultRotation -= diff * vaultAngleStep;
+        updateVaultUI();
+      }
+
+      function nextAchievement() {
+        if (activeAchievementIndex < totalAchievements - 1) {
+          activeAchievementIndex += 1;
+          currentVaultRotation -= vaultAngleStep;
+          updateVaultUI();
+        }
+      }
+
+      function prevAchievement() {
+        if (activeAchievementIndex > 0) {
+          activeAchievementIndex -= 1;
+          currentVaultRotation += vaultAngleStep;
+          updateVaultUI();
+        }
+      }
+
+      if (nextBtn) nextBtn.addEventListener("click", nextAchievement);
+      if (prevBtn) prevBtn.addEventListener("click", prevAchievement);
+
+      stepButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const idx = parseInt(btn.getAttribute("data-step"), 10);
+          selectAchievement(idx);
+        });
+      });
+
+      window.addEventListener("keydown", (e) => {
+        if (!achievementsSection || !achievementsSection.classList.contains("is-visible")) return;
+        if (e.key === "ArrowRight") nextAchievement();
+        if (e.key === "ArrowLeft") prevAchievement();
+      });
+
+      let vaultWheelLock = false;
+      let vaultWheelDelta = 0;
+      let vaultWheelResetTimer = null;
+      const VAULT_WHEEL_THRESHOLD = 220;
+      const VAULT_WHEEL_COOLDOWN = 750;
+
+      if (achievementsSection) {
+        achievementsSection.addEventListener("wheel", (e) => {
+          if (e.target.closest("button") && !e.target.closest(".pedestal-slot")) {
+            return;
+          }
+
+          const delta = Math.abs(e.deltaY) >= Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
+          const isForward = delta > 0;
+          const isBackward = delta < 0;
+
+          if (isBackward && activeAchievementIndex === 0) {
+            vaultWheelDelta = 0;
+            return;
+          }
+
+          e.preventDefault();
+
+          if (vaultWheelLock) {
+            return;
+          }
+
+          vaultWheelDelta += delta;
+          clearTimeout(vaultWheelResetTimer);
+          vaultWheelResetTimer = setTimeout(() => {
+            vaultWheelDelta = 0;
+          }, 240);
+
+          if (Math.abs(vaultWheelDelta) < VAULT_WHEEL_THRESHOLD) {
+            return;
+          }
+
+          const stepForward = vaultWheelDelta > 0;
+          vaultWheelDelta = 0;
+          vaultWheelLock = true;
+
+          if (stepForward && activeAchievementIndex === totalAchievements - 1) {
+            const contactEl = document.getElementById("screen-04");
+            if (contactEl) {
+              contactEl.scrollIntoView({
+                behavior: prefersReducedMotion ? "auto" : "smooth",
+                block: "start"
+              });
+            }
+          } else if (stepForward) {
+            nextAchievement();
+          } else if (!stepForward) {
+            prevAchievement();
+          }
+
+          setTimeout(() => {
+            vaultWheelLock = false;
+            vaultWheelDelta = 0;
+          }, VAULT_WHEEL_COOLDOWN);
+        }, { passive: false });
+      }
+
+      renderPedestals();
+      updateVaultUI();
+
+      container.addEventListener('scroll', () => {
+        if (scrollRaf) cancelAnimationFrame(scrollRaf);
+        scrollRaf = requestAnimationFrame(() => {
+          updateAboutReveal();
+          updatePinnedProjects();
+          updatePinnedStack();
+        });
+      }, { passive: true });
+      updateAboutReveal();
+      updatePinnedProjects();
+      updatePinnedStack();
+
+      // Smooth click-to-scroll navigation
+      triggers.forEach((trigger) => {
+        trigger.addEventListener('click', (e) => {
+          e.preventDefault();
+          const targetId = trigger.getAttribute('data-target');
+          const targetEl = document.getElementById(targetId);
+          if (targetEl) {
+            targetEl.scrollIntoView({
+              behavior: prefersReducedMotion ? 'auto' : 'smooth',
+              block: 'start'
+            });
+          }
+        });
+      });
+
+      // Update active states for TopNavBar and Bottom-Center Indicator
+      function setActiveScreen(screenId) {
+        const normalizedId = screenId === 'screen-about' ? 'screen-01' : screenId === 'screen-achievements' ? 'screen-03' : screenId;
+        navLinks.forEach((link) => {
+          const isMatch = link.getAttribute('data-target') === normalizedId;
+          link.classList.toggle('text-primary', isMatch);
+          link.classList.toggle('dark:text-primary', isMatch);
+          link.classList.toggle('text-on-surface-variant', !isMatch);
+          link.classList.toggle('dark:text-on-surface-variant', !isMatch);
+        });
+
+        sideDots.forEach((dot) => {
+          const isMatch = dot.getAttribute('data-target') === normalizedId;
+          const label = dot.querySelector('.side-label');
+          const pill = dot.querySelector('.side-pill');
+
+          if (label) {
+            label.classList.toggle('text-primary', isMatch);
+            label.classList.toggle('text-on-surface-variant', !isMatch);
+          }
+          if (pill) {
+            pill.classList.toggle('w-4', isMatch);
+            pill.classList.toggle('bg-primary', isMatch);
+            pill.classList.toggle('w-2', !isMatch);
+            pill.classList.toggle('bg-outline-variant', !isMatch);
+          }
+        });
+      }
+
+      // IntersectionObserver for scroll transitions & active indicator
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              setActiveScreen(entry.target.id);
+            }
+          });
+        },
+        {
+          root: container,
+          threshold: 0.25
+        }
+      );
+
+      sections.forEach((section) => observer.observe(section));
+    })();
+  </script>
+</body></html>

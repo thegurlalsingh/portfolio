@@ -1,0 +1,338 @@
+@tailwind base;
+@tailwind components;
+
+/* Author styles come before the utility layer to match the original CDN cascade. */
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background-color: #000000;
+    }
+
+    .syne-font {
+      font-family: 'Syne', sans-serif;
+    }
+
+    .space-font {
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    /* Opening Domino-Cascade Transition Overlay */
+    #dominoOverlay {
+      transition: opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.55s;
+    }
+    #dominoOverlay.domino-fade-out {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    .domino-block {
+      width: 14px;
+      height: 68px;
+      background-color: #ffffff;
+      border-radius: 2px;
+      transform-origin: bottom right;
+      transform: rotate(0deg);
+      will-change: transform;
+    }
+    @keyframes dominoFall {
+      0% {
+        transform: rotate(0deg);
+      }
+      72% {
+        transform: rotate(82deg);
+      }
+      86% {
+        transform: rotate(77deg);
+      }
+      100% {
+        transform: rotate(82deg);
+      }
+    }
+    .domino-block.domino-falling {
+      animation: dominoFall 0.4s cubic-bezier(0.45, 0.05, 0.55, 0.95) forwards;
+    }
+
+    /* Monochrome Decryption Speed Slider */
+    input[type="range"].decrypt-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 2px;
+      background: rgba(255, 255, 255, 0.25);
+      border-radius: 9999px;
+      outline: none;
+    }
+    input[type="range"].decrypt-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 12px;
+      height: 12px;
+      border-radius: 9999px;
+      background: #ffffff;
+      border: 1px solid #000000;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    input[type="range"].decrypt-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.2);
+      box-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+    }
+    input[type="range"].decrypt-slider::-moz-range-thumb {
+      width: 12px;
+      height: 12px;
+      border-radius: 9999px;
+      background: #ffffff;
+      border: 1px solid #000000;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    input[type="range"].decrypt-slider::-moz-range-thumb:hover {
+      transform: scale(1.2);
+      box-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+    }
+
+    .scroll-container {
+      height: 100vh;
+      overflow-y: scroll;
+      scroll-snap-type: y mandatory;
+      scroll-behavior: smooth;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    .scroll-container::-webkit-scrollbar {
+      display: none;
+    }
+
+    .screen-section {
+      height: 100vh;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+    }
+
+    .about-pinned-section {
+      height: 500vh;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+    }
+
+    .reveal-word {
+      color: rgba(255, 255, 255, 0.18);
+      transition: color 0.15s ease-out, text-shadow 0.15s ease-out;
+      display: inline-block;
+    }
+    .reveal-word.is-active {
+      color: rgba(255, 255, 255, 1);
+      text-shadow: 0 0 24px rgba(255, 255, 255, 0.28);
+    }
+
+    .projects-pinned-section {
+      height: 300vh;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+    }
+
+    .stack-pinned-section {
+      height: 500vh;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+    }
+
+    /* Isometric 4-Layer Tech Stack */
+    .iso-scene {
+      perspective: 1600px;
+    }
+    .iso-stack {
+      transform-style: preserve-3d;
+      transform: rotateX(56deg) rotateZ(-42deg);
+      transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .iso-slab {
+      transform-style: preserve-3d;
+      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+                  opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.4s ease,
+                  background-color 0.4s ease,
+                  box-shadow 0.5s ease;
+    }
+    .iso-pillar {
+      transform-style: preserve-3d;
+      transition: height 0.7s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s ease;
+    }
+    .panel-transition {
+      transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1), transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Interactive Trophy Vault 3D Pedestal Stage */
+    .vault-scene {
+      perspective: 1400px;
+    }
+    .vault-carousel {
+      transform-style: preserve-3d;
+      transition: transform 0.95s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .pedestal-slot {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform-style: preserve-3d;
+      transition: opacity 0.45s ease, filter 0.45s ease;
+    }
+    .pedestal-base {
+      transform: rotateX(68deg);
+      transform-style: preserve-3d;
+    }
+    @keyframes floatArtifact {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    .artifact-float {
+      animation: floatArtifact 4.2s ease-in-out infinite;
+    }
+    .hud-enter {
+      animation: hudFadeIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes hudFadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Transition 1 -> 2: Curtain Wipe & Scale */
+    .reveal-curtain {
+      clip-path: inset(15% 0 0 0);
+      transform: scale(0.96);
+      opacity: 0;
+      transition: clip-path 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+                  transform 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+                  opacity 0.65s ease-out;
+    }
+    .is-visible .reveal-curtain {
+      clip-path: inset(0 0 0 0);
+      transform: scale(1);
+      opacity: 1;
+    }
+
+    /* Transition 2 -> 3: Horizontal Slide & Skew */
+    .reveal-slide-skew {
+      transform: translateX(60px) skewY(2deg);
+      opacity: 0;
+      transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+                  opacity 0.7s ease-out;
+    }
+    .is-visible .reveal-slide-skew {
+      transform: translateX(0) skewY(0deg);
+      opacity: 1;
+    }
+    .reveal-slide-skew-delay {
+      transition-delay: 0.14s;
+    }
+
+    /* Transition 3 -> 4: 3D Perspective Zoom */
+    .reveal-perspective {
+      transform: perspective(1200px) rotateX(10deg) scale(0.92);
+      opacity: 0;
+      transform-origin: center bottom;
+      transition: transform 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+                  opacity 0.75s ease-out;
+    }
+    .is-visible .reveal-perspective {
+      transform: perspective(1200px) rotateX(0deg) scale(1);
+      opacity: 1;
+    }
+
+    /* Crazy Hero <-> Tic-Tac-Toe Transitions */
+    .hero-piece {
+      transition: transform 0.65s cubic-bezier(0.68, -0.55, 0.265, 1.55),
+                  opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1),
+                  filter 0.55s ease-out;
+      will-change: transform, opacity, filter;
+    }
+
+    .hero-crazy-exit .hero-piece-pill {
+      transform: perspective(900px) translate3d(-120px, -160px, 120px) rotateZ(-24deg) rotateX(45deg) scale(0.35);
+      opacity: 0;
+      filter: blur(10px);
+      pointer-events: none;
+    }
+
+    .hero-crazy-exit .hero-piece-title {
+      transform: perspective(900px) translate3d(0, -40px, -300px) rotateX(65deg) skewX(-18deg) scale(1.45);
+      opacity: 0;
+      filter: blur(18px);
+      pointer-events: none;
+    }
+
+    .hero-crazy-exit .hero-piece-sub {
+      transform: perspective(900px) translate3d(160px, 60px, 100px) rotateZ(18deg) rotateY(-35deg) scale(0.4);
+      opacity: 0;
+      filter: blur(10px);
+      pointer-events: none;
+    }
+
+    .hero-crazy-exit .hero-piece-actions {
+      transform: perspective(900px) translate3d(-80px, 180px, -150px) rotateX(-50deg) scale(0.3);
+      opacity: 0;
+      filter: blur(12px);
+      pointer-events: none;
+    }
+
+    .hero-crazy-exit .hero-piece-scroll {
+      transform: translate3d(0, 100px, 0) scale(0.4);
+      opacity: 0;
+      filter: blur(8px);
+      pointer-events: none;
+    }
+
+    /* Tic-Tac-Toe Overlay Kinetic Entrance & Exit */
+    #tttContainer {
+      transform: perspective(1100px) scale(0.55) rotateX(-25deg) rotateZ(4deg);
+      opacity: 0;
+      filter: blur(16px);
+      pointer-events: none;
+      transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+                  opacity 0.5s ease-out,
+                  filter 0.5s ease-out;
+      will-change: transform, opacity, filter;
+    }
+
+    #tttContainer.ttt-active {
+      transform: perspective(1100px) scale(1) rotateX(0deg) rotateZ(0deg);
+      opacity: 1;
+      filter: blur(0px);
+      pointer-events: auto;
+    }
+
+    @keyframes drawIn {
+      from {
+        opacity: 0;
+        transform: scale(0.75) rotate(-8deg);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1) rotate(0deg);
+      }
+    }
+    .mark-animate {
+      animation: drawIn 180ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .scroll-container {
+        scroll-behavior: auto;
+      }
+      #dominoOverlay {
+        display: none !important;
+      }
+      .reveal-curtain,
+      .reveal-slide-skew,
+      .reveal-perspective,
+      .hero-piece,
+      #tttContainer {
+        clip-path: none !important;
+        transform: none !important;
+        filter: none !important;
+        transition: opacity 0.2s ease !important;
+      }
+    }
+  
+
+@tailwind utilities;
